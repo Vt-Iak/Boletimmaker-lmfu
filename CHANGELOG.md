@@ -3,6 +3,23 @@
 Formato: alterações agrupadas por etapa do plano
 (`referencia/redesign/melhorar-boletim.md`). Datas em AAAA-MM-DD.
 
+## [1.6.1-beta] — 2026-12-03
+
+- **Layout de celular também pela largura da tela** (até 820 px): o Chrome do
+  celular com "site para computador" ligado se dizia computador e abria a
+  interface de computador, com as variáveis da edição ocupando meia tela.
+- **Barra de cima** fixa: some ao rolar para baixo e volta ao rolar para cima.
+  O botão ↑ esconde de vez (guardado no aparelho); "Barra" traz de volta.
+- **Painéis** com as abas Bloco, Estrutura, Fontes e Revisão (antes só Bloco e
+  "Estrutura e fontes").
+- **Variáveis da edição** num botão de calendário na barra de cima, abrindo
+  como folha que sobe (com as datas da cobertura lado a lado).
+- Pauta e Carrossel ocupam o espaço da barra quando ela some.
+- Endereços de `style.css` e `app.js` com `?v=` da versão: o celular não usa
+  mais a cópia antiga guardada.
+- Testes: suíte `celular-auto` (janela estreita, sem escolha manual) e novas
+  verificações na suíte `celular` (48).
+
 ## [1.6.0-beta] — 2026-11-22
 
 - **Layout de celular:** quando o navegador é de celular, a interface muda para

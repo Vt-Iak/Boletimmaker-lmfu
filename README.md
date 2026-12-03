@@ -4,7 +4,7 @@ Editor do **Boletim Econômico semanal** da Liga de Mercado Financeiro, publicad
 com o Laboratório de CSA da UNISO. Produz duas páginas A4 (frente e verso) e
 exporta em PDF com links clicáveis.
 
-- Versão: **1.6.0-beta** (Beta)
+- Versão: **1.6.1-beta** (Beta)
 - Autor: João Vitor C. Soares
 - Tecnologia: HTML + CSS + JavaScript ES2017. Não usa framework, build nem servidor.
 - **Plataforma principal:** <https://vt-iak.github.io/Boletimmaker-lmfu/> (GitHub Pages + Firebase; login por e-mail ou Google, sem conta Claude)
@@ -164,15 +164,18 @@ por tema. Não precisa abrir o Claude nem o GitHub.
 
 ### No celular
 
-O app reconhece o navegador de celular (`navigator.userAgentData.mobile` ou o
-nome do navegador) e troca a moldura. A folha e os slides continuam iguais.
-Com a **versão para computador** do navegador ligada, vale o layout de
-computador.
+O app troca a moldura quando o navegador é de celular
+(`navigator.userAgentData.mobile` ou o nome do navegador) **ou** quando a tela
+tem até 820 px de largura. A largura cobre o Chrome do celular com "site para
+computador" ligado, que se diz computador. A folha e os slides continuam iguais.
 
-- **Em cima:** edição, status, salvamento, desfazer e refazer.
-- **Embaixo:** Página · Pauta · Carrossel · **Painel** (ou **Filtros**, na Pauta) · **Mais**.
-- **Painel:** sobe de baixo, com o bloco selecionado e a estrutura e fontes.
-  Tocar num bloco mostra a etiqueta **Ajustar …**, que abre o painel dele.
+- **Em cima:** edição, status, Variáveis da edição (calendário), desfazer,
+  salvamento e ↑ para esconder a barra. A barra some ao rolar para baixo e
+  volta ao rolar para cima; escondida à mão, volta pelo botão **Barra**.
+- **Embaixo:** Página · Pauta · Carrossel · **Painéis** (ou **Filtros** na Pauta,
+  **Ajustes** no Carrossel) · **Mais**.
+- **Painéis:** sobem de baixo, com as abas **Bloco**, **Estrutura**, **Fontes** e
+  **Revisão**. Tocar num bloco mostra a etiqueta **Ajustar …**, que abre o painel dele.
 - **Mais:** Verificar, Exportar PDF, Variáveis da edição, Acervo, calculadora,
   zoom da página, tema, Configurações e as ações da edição (nova, próxima,
   duplicar, importar, backup…).

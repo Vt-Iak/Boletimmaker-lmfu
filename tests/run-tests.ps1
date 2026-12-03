@@ -48,19 +48,20 @@ $Suites = @(
   @{ Name = "acervo";                Setup = "limpo-salvamento-imediato.js";   Query = "";            Out = "acout" },
   @{ Name = "pauta";                 Setup = "limpo-salvamento-imediato.js";   Query = "";            Out = "ptout"; Budget = 200000 },
   @{ Name = "carrossel";             Setup = "limpo-salvamento-imediato.js";   Query = "";            Out = "csout"; Budget = 400000 },
-  @{ Name = "celular";               Setup = "celular.js";                     Query = "";            Out = "mbout" },
+  @{ Name = "celular";               Setup = "celular.js";                     Query = "";            Out = "mbout"; Budget = 120000 },
+  @{ Name = "celular-auto";          Setup = "limpo-salvamento-imediato.js";   Query = "";            Out = "maout"; Janela = "600,900"; Label = "celular-auto (janela estreita)" },
   @{ Name = "ocultar-blocos";        Setup = "limpo-salvamento-imediato.js";   Query = "";            Out = "hd" },
   @{ Name = "excluir-blocos";        Setup = "limpo-salvamento-imediato.js";   Query = "";            Out = "rm" },
   @{ Name = "termometro";            Setup = "limpo.js";                       Query = "";            Out = "th" },
   @{ Name = "completa";              Setup = "limpo-salvamento-imediato.js";   Query = "";            Out = "fullout"; Budget = 90000 }
 )
 
-function Invoke-Page([string]$file, [string]$query, [string]$tag, [int]$vt) {
+function Invoke-Page([string]$file, [string]$query, [string]$tag, [int]$vt, [string]$janela = "1600,1000") {
   $prof = Join-Path $Work ("perfil-" + $tag)
   if (Test-Path $prof) { Remove-Item -Recurse -Force $prof }
   $url = "file:///" + ($file -replace "\\", "/") + $query
   $edgeArgs = @("--headless=new", "--disable-gpu", "--no-first-run", "--allow-file-access-from-files",
-            "--user-data-dir=$prof", "--virtual-time-budget=$vt", "--window-size=1600,1000", "--dump-dom", $url)
+            "--user-data-dir=$prof", "--virtual-time-budget=$vt", "--window-size=$janela", "--dump-dom", $url)
   $prev = $ErrorActionPreference; $ErrorActionPreference = "SilentlyContinue"
   $dom = & $Edge @edgeArgs 2>$null | Out-String
   $ErrorActionPreference = $prev
@@ -94,7 +95,7 @@ foreach ($s in $Suites) {
           $body + "<script>`n$steps`n</script></body></html>"
   $file = Join-Path $Work ("teste-$i.html")
   [System.IO.File]::WriteAllText($file, $html, (New-Object System.Text.UTF8Encoding $false))
-  $out = Get-Pre (Invoke-Page $file $s.Query "s$i" $(if ($s.Budget) { $s.Budget } else { $Budget })) $s.Out
+  $out = Get-Pre (Invoke-Page $file $s.Query "s$i" $(if ($s.Budget) { $s.Budget } else { $Budget }) $(if ($s.Janela) { $s.Janela } else { "1600,1000" })) $s.Out
   if ($null -eq $out) {
     Write-Host "[SEM RESULTADO] $label" -ForegroundColor Red
     $falhas++; $resumo += "{0,-42} sem resultado" -f $label; continue

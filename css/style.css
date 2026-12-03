@@ -1393,14 +1393,28 @@ body.is-reviewer .cs-add{display:none;}
    app.js. Ligado pelo navegador de celular ou em Configurações → Interface.
    A folha e os slides não mudam; só a moldura em volta.
    ========================================================================== */
-.mob-nav, .mob-fundo, .mob-sheet, .mob-chip, .mob-editor, .mob-sheet-head, .mob-so{display:none !important;}
+.mob-nav, .mob-fundo, .mob-sheet, .mob-chip, .mob-editor, .mob-sheet-head, .mob-so, .mob-barra-so, .mob-mostrar-barra{display:none !important;}
 
 html.layout-celular{--status-h:0px; --mob-nav-h:58px; --mob-safe:env(safe-area-inset-bottom, 0px); --left-w:0px; --right-w:0px;}
 html.layout-celular body{padding-bottom:calc(var(--mob-nav-h) + var(--mob-safe));}
 html.layout-celular .status-bar, html.layout-celular .zoom-bar,
 html.layout-celular .block-toolbar, html.layout-celular .text-format-bubble{display:none !important;}
 
-/* Barra de cima: edição, status, salvamento, desfazer/refazer */
+/* Barra de cima: fixa no topo; esconde ao rolar para baixo (mob-barra-rolando)
+   ou à mão (mob-barra-oculta, que também devolve o espaço dela).
+   --barra-vis = altura da barra quando aparece, 0 quando escondida. */
+html.layout-celular{--barra-vis:var(--toolbar-h);}
+html.layout-celular.mob-barra-rolando, html.layout-celular.mob-barra-oculta{--barra-vis:0px;}
+html.layout-celular .toolbar{position:fixed; left:0; right:0; top:0; transition:transform .22s ease; box-shadow:0 1px 6px rgba(16,24,40,.08);}
+html.layout-celular body{padding-top:var(--toolbar-h);}
+html.layout-celular.mob-barra-oculta body{padding-top:0;}
+html.layout-celular.mob-barra-rolando .toolbar, html.layout-celular.mob-barra-oculta .toolbar{transform:translateY(-110%); box-shadow:none;}
+html.layout-celular .mob-barra-so{display:flex !important;}
+html.layout-celular #btnRedo{display:none !important;}
+html.layout-celular.mob-barra-oculta .mob-mostrar-barra{display:inline-flex !important; position:fixed; top:8px; right:8px; z-index:51; align-items:center; gap:4px; height:34px; padding:0 12px 0 8px;
+  border:1px solid var(--ui-border); border-radius:17px; background:var(--ui-surface); color:var(--ui-text); opacity:.92; font:500 12.5px/1 var(--ui-font); box-shadow:0 4px 12px rgba(16,24,40,.18); cursor:pointer;}
+.mob-mostrar-barra .ic{width:16px; height:16px;}
+/* Barra de cima: edição, status, variáveis, desfazer, salvamento, esconder */
 html.layout-celular .tb-row{flex-wrap:nowrap; gap:6px; padding:8px 10px;}
 html.layout-celular .brand-mark, html.layout-celular .brand-mini, html.layout-celular .version-chip,
 html.layout-celular .modo-seg, html.layout-celular .menu-wrap, html.layout-celular .tb-spacer,
@@ -1442,8 +1456,8 @@ html.layout-celular .mob-sheet-head{display:flex !important; position:sticky; to
 .mob-fechar .ic{width:20px; height:20px; transform:rotate(45deg);}
 .mob-seg{flex:1 1 auto; display:flex; gap:3px; padding:3px; border:1px solid var(--ui-border); border-radius:10px; background:var(--ui-subtle);}
 .mob-seg button{flex:1 1 0; height:36px; border:none; border-radius:8px; background:transparent; color:var(--ui-muted); font:500 13.5px/1 var(--ui-font); cursor:pointer;}
-html.layout-celular.camada-painel:not(.mob-painel-estrutura) #inspector .mob-seg [data-mob-aba="props"],
-html.layout-celular.mob-painel-estrutura #structurePanel .mob-seg [data-mob-aba="estrutura"]{background:var(--ui-surface); color:var(--ui-text); box-shadow:0 1px 2px rgba(16,24,40,.14);}
+.mob-seg button.is-on{background:var(--ui-surface); color:var(--ui-text); font-weight:600; box-shadow:0 1px 2px rgba(16,24,40,.14);}
+html.layout-celular .side-panel .panel-tabs{display:none;}
 
 /* Painéis da Página (propriedades | estrutura e fontes) como folhas que sobem */
 html.layout-celular .side-panel, html.layout-celular body.panels-hidden .side-panel{
@@ -1544,3 +1558,8 @@ html.layout-celular .vars-cob .vars-rot{grid-column:1 / -1;}
 html.layout-celular .vars-cob input{width:100%;}
 /* O destaque de foco dos campos da folha não vale na janela de texto (fundo de papel) */
 html.layout-celular .mob-editor-campo, html.layout-celular .mob-editor-campo:hover, html.layout-celular .mob-editor-campo:focus{background:#fff !important; color:#111;}
+
+/* Pauta e Carrossel ocupam o espaço da barra de cima quando ela some */
+html.layout-celular .pauta-view, html.layout-celular .cs-view{top:var(--barra-vis); transition:top .22s ease;}
+html.layout-celular .pauta-detalhe{top:calc(var(--barra-vis) + 50px);}
+html.layout-celular.camada-detalhe .mob-voltar{top:var(--barra-vis);}

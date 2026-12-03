@@ -115,12 +115,62 @@ step(function () {
 }, 400);
 
 step(function () {
-  ok("painel troca para Estrutura e fontes", html().contains("mob-painel-estrutura") && getComputedStyle($("#structurePanel")).visibility === "visible");
+  ok("painel troca para Estrutura", html().contains("mob-painel-estrutura") && getComputedStyle($("#structurePanel")).visibility === "visible" && !$("#tabEstrutura").hidden);
+  ok("painel com as 4 abas (Bloco, Estrutura, Fontes, Revisão)", $$("#structurePanel [data-mob-aba]").map(function (b) { return b.textContent; }).join(",") === "Bloco,Estrutura,Fontes,Revisão");
+  $('#structurePanel [data-mob-aba="fontes"]').click();
+}, 400);
+
+step(function () {
+  ok("aba Fontes do painel da esquerda", !$("#tabFontes").hidden && $("#tabEstrutura").hidden && $('#structurePanel [data-mob-aba="fontes"]').classList.contains("is-on"));
+  $('#structurePanel [data-mob-aba="revisao"]').click();
+}, 300);
+
+step(function () {
+  ok("aba Revisão do painel da esquerda", !$("#tabRevisao").hidden);
+  $('#structurePanel [data-mob-aba="props"]').click();
+}, 300);
+
+step(function () {
+  ok("aba Bloco volta às propriedades", !html().contains("mob-painel-estrutura") && getComputedStyle($("#inspector")).visibility === "visible");
   $("#mobFundo").click();
 }, 400);
 
 step(function () {
   ok("tocar no fundo fecha o painel", !html().contains("camada-painel"));
+  $("#btnMobVars").click();
+}, 700);
+
+step(function () {
+  ok("botão de calendário na barra abre as Variáveis", html().contains("camada-vars") && getComputedStyle($("#varsBar")).display === "flex");
+  $('#varsBar [data-mob-act="fechar"]').click();
+}, 400);
+
+step(function () {
+  ok("fechar as Variáveis", !html().contains("camada-vars"));
+  $("#btnMobOcultar").click();
+}, 600);
+
+step(function () {
+  ok("esconder a barra de cima", html().contains("mob-barra-oculta") && getComputedStyle($("#toolbar")).transform !== "none");
+  ok("escolha guardada neste aparelho", localStorage.getItem("boletimMaker.barraOculta") === "1");
+  ok("botão para mostrar a barra aparece", getComputedStyle($("#mobMostrarBarra")).display !== "none");
+  $("#mobMostrarBarra").click();
+}, 400);
+
+step(function () {
+  ok("mostrar a barra de novo", !html().contains("mob-barra-oculta") && localStorage.getItem("boletimMaker.barraOculta") === null);
+  window.scrollTo(0, 900);
+  window.dispatchEvent(new Event("scroll")); // no relógio simulado o navegador não dispara sozinho
+}, 500);
+
+step(function () {
+  ok("rolar para baixo esconde a barra", html().contains("mob-barra-rolando"), "scrollY " + window.scrollY);
+  window.scrollTo(0, 0);
+  window.dispatchEvent(new Event("scroll"));
+}, 500);
+
+step(function () {
+  ok("rolar para cima mostra a barra", !html().contains("mob-barra-rolando"));
   nav("carrossel");
 }, 700);
 

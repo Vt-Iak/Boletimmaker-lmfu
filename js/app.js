@@ -39,7 +39,7 @@
   "use strict";
 
   var STORAGE_KEY = "boletimMaker.v1";
-  var APP_VERSION = "1.6.0-beta";
+  var APP_VERSION = "1.6.1-beta";
   // Pasta do site (onde estão js/ e css/), tirada do endereço deste script:
   // arquivos carregados sob demanda (js/vendor/) funcionam no site, no disco
   // e nos testes, que abrem a página de outra pasta.
@@ -8802,7 +8802,7 @@
      janela de texto), em vez de sair do site.
      --------------------------------------------------------------------- */
   var LAYOUT_KEY = "boletimMaker.layout";
-  var LAYOUTS = [["auto", "Automático (pelo navegador: celular ou computador)"], ["celular", "Celular"], ["computador", "Computador"]];
+  var LAYOUTS = [["auto", "Automático (celular, tablet em pé ou janela estreita)"], ["celular", "Celular"], ["computador", "Computador"]];
   var mob = { camada: null, historico: false, ignorarPop: false, orig: null, attr: "path", path: "", linha: false, largura: 0 };
   var wsSetZoom = null; // vem de initWorkspaceZoom
 
@@ -8816,9 +8816,17 @@
     if (d && d.mobile === true) return true;
     return /Android.*Mobile|iPhone|iPod|Windows Phone|Opera Mini|IEMobile/i.test(navigator.userAgent || "");
   }
+  // Tela estreita também conta: o Chrome do celular com "site para computador"
+  // ligado (padrão em vários aparelhos) diz que é computador, mas a tela é de
+  // celular. Até 820 px de largura (celular, tablet em pé, janela estreita).
+  var MOB_LARGURA = 820;
+  function telaEstreita() {
+    var w = Math.min(window.innerWidth || 9999, (document.documentElement && document.documentElement.clientWidth) || 9999);
+    return w <= MOB_LARGURA;
+  }
   function celular() { return document.documentElement.classList.contains("layout-celular"); }
   function aplicarLayout() {
-    var e = layoutEscolhido(), m = e === "celular" || (e === "auto" && navegadorCelular());
+    var e = layoutEscolhido(), m = e === "celular" || (e === "auto" && (navegadorCelular() || telaEstreita()));
     if (!m && celular()) mobFecharTudo();
     document.documentElement.classList.toggle("layout-celular", m);
     return m;
@@ -8828,7 +8836,7 @@
   // Escolha em Configurações → Interface (fica neste aparelho, não na conta).
   function escolherLayout(v) {
     try { if (v === "auto") localStorage.removeItem(LAYOUT_KEY); else localStorage.setItem(LAYOUT_KEY, v); } catch (e) { /* vale até recarregar */ }
-    var m = aplicarLayout();
+    var m = mobAplicar();
     if (m) mobAjustarZoom();
     else if (wsSetZoom) wsSetZoom(1);
     mobAoTrocarModo();
@@ -8957,11 +8965,11 @@
   }
 
   // ---- Menu "Mais" ----
-  var MOB_TOPO = ["btnCheck", "btnPrint", "btnAcervo", "btnSettings", "btnTheme"]; // escondidos na barra do celular, mas valem aqui
+  var MOB_TOPO = ["btnCheck", "btnPrint", "btnAcervo", "btnSettings", "btnTheme", "btnRedo"]; // escondidos na barra do celular, mas valem aqui
   var MOB_ACOES = [
     ["Boletim", [["btnCheck", "Verificar pendências", "alert"], ["btnPrint", null, "download"], ["#vars", "Variáveis da edição", "calendar"],
       ["btnAcervo", "Acervo de matérias", "search"], ["btnThermoCalc", "Calculadora do termômetro", "chart"]]],
-    ["Tela", [["#ajustar", "Página na largura da tela", "fit"], ["btnZoomReset", "Página em tamanho real (100%)", "file"],
+    ["Tela", [["#barra", null, "up"], ["btnRedo", "Refazer", "redo"], ["#ajustar", "Página na largura da tela", "fit"], ["btnZoomReset", "Página em tamanho real (100%)", "file"],
       ["btnTheme", "Tema do editor (claro / escuro)", "auto"], ["btnSettings", "Configurações", "gear"]]],
     ["Edição", [["btnNewEdition", null, "file"], ["btnNextEdition", null, "calendar"], ["btnDuplicate", null, "copy"], ["btnRename", null, "edit"],
       ["btnImportJson", null, "upload"], ["btnExportJson", null, "download"], ["btnBackupAll", null, "save"],
@@ -8980,7 +8988,8 @@
     box.querySelector(".mob-acoes-lista").innerHTML = MOB_ACOES.map(function (g) {
       var itens = g[1].filter(function (a) { return mobVisivel(a[0]); }).map(function (a) {
         var orig = a[0].charAt(0) === "#" ? null : document.getElementById(a[0]);
-        var rot = a[1] || (orig ? orig.textContent.replace(/…$/, "…").trim() : a[0]);
+        var rot = a[0] === "#barra" ? (document.documentElement.classList.contains("mob-barra-oculta") ? "Mostrar a barra de cima" : "Esconder a barra de cima")
+          : a[1] || (orig ? orig.textContent.trim() : a[0]);
         var extra = a[0] === "btnCheck" ? badge("checkBadge") : a[0] === "btnSettings" ? badge("pedidosBadge") : "";
         return '<button type="button" class="mob-acao' + (a[0] === "btnDelete" ? " danger" : "") + '" data-mob-acao="' + esc(a[0]) + '">' + icon(a[2]) + "<span>" + esc(rot) + "</span>" + extra + "</button>";
       }).join("");
@@ -8993,6 +9002,7 @@
     if (id === "#vars") { mobAbrir("vars"); return; }
     mobFechar();
     if (id === "#ajustar") { mobAjustarZoom(); return; }
+    if (id === "#barra") { mobBarra(!document.documentElement.classList.contains("mob-barra-oculta"), true); return; }
     setTimeout(function () { clickId(id); }, 0);
   }
   // Ponto no botão "Mais" quando há pendência no Verificar ou pedido de acesso.
@@ -9011,7 +9021,8 @@
       if (b.dataset.mobNav !== "painel" && b.dataset.mobNav !== "mais") b.setAttribute("aria-current", on ? "page" : "false");
     });
     var painel = document.querySelector('#mobNav [data-mob-nav="painel"] span');
-    if (painel) painel.textContent = modoAtual === "pauta" ? "Filtros" : "Painel";
+    if (painel) painel.textContent = modoAtual === "pauta" ? "Filtros" : modoAtual === "carrossel" ? "Ajustes" : "Painéis";
+    document.documentElement.classList.remove("mob-barra-rolando");
     mobFecharTudo();
     mobChip();
   }
@@ -9028,9 +9039,56 @@
       return;
     }
     if (mob.camada === "painel") { mobFechar(); return; }
-    document.documentElement.classList.toggle("mob-painel-estrutura", !selection);
+    mobAba(selection ? "props" : mob.aba && mob.aba !== "props" ? mob.aba : "estrutura");
     mobAbrir("painel");
   }
+  // Abas do painel no celular: o bloco selecionado e as três abas do painel
+  // da esquerda do computador (Estrutura, Fontes, Revisão).
+  var MOB_ABAS = [["props", "Bloco"], ["estrutura", "Estrutura"], ["fontes", "Fontes"], ["revisao", "Revisão"]];
+  function mobAba(a) {
+    mob.aba = a;
+    document.documentElement.classList.toggle("mob-painel-estrutura", a !== "props");
+    if (a !== "props") showLeftTab(a);
+    document.querySelectorAll("[data-mob-aba]").forEach(function (b) {
+      var on = b.dataset.mobAba === a;
+      b.classList.toggle("is-on", on);
+      b.setAttribute("aria-selected", on ? "true" : "false");
+    });
+  }
+
+  // Barra de cima: esconder à mão (fica guardado neste aparelho) ou ao rolar.
+  var BARRA_KEY = "boletimMaker.barraOculta";
+  function mobBarra(oculta, guardar) {
+    var h = document.documentElement;
+    h.classList.toggle("mob-barra-oculta", !!oculta);
+    h.classList.remove("mob-barra-rolando");
+    if (guardar) {
+      try { if (oculta) localStorage.setItem(BARRA_KEY, "1"); else localStorage.removeItem(BARRA_KEY); } catch (e) { /* só agora */ }
+    }
+  }
+  var mobUltimoY = {};
+  function mobRolagem(y, onde) {
+    var h = document.documentElement;
+    if (!celular() || mob.camada || h.classList.contains("mob-barra-oculta")) { mobUltimoY[onde] = y; return; }
+    var d = y - (mobUltimoY[onde] || 0);
+    if (Math.abs(d) < 8) return;
+    mobUltimoY[onde] = y;
+    h.classList.toggle("mob-barra-rolando", d > 0 && y > 60);
+  }
+  // No celular as Variáveis sobem como folha: saem de dentro da barra de cima
+  // (que pode estar escondida) e voltam para ela no layout de computador.
+  function mobPosicionarVars() {
+    var v = document.getElementById("varsBar"), tb = document.getElementById("toolbar");
+    if (!v || !tb) return;
+    if (celular() && v.parentNode === tb) document.body.appendChild(v);
+    else if (!celular() && v.parentNode !== tb) tb.appendChild(v);
+  }
+  function mobAplicar() {
+    var m = aplicarLayout();
+    mobPosicionarVars();
+    return m;
+  }
+
   function mobChip() {
     var chip = document.getElementById("mobChip");
     if (!chip) return;
@@ -9045,9 +9103,20 @@
     nav.className = "mob-nav no-print";
     nav.id = "mobNav";
     nav.setAttribute("aria-label", "Navegação");
-    nav.innerHTML = [["pagina", "file", "Página"], ["pauta", "news", "Pauta"], ["carrossel", "slides", "Carrossel"], ["painel", "panels", "Painel"], ["mais", "more", "Mais"]]
+    nav.innerHTML = [["pagina", "file", "Página"], ["pauta", "news", "Pauta"], ["carrossel", "slides", "Carrossel"], ["painel", "panels", "Painéis"], ["mais", "more", "Mais"]]
       .map(function (n) { return '<button type="button" data-mob-nav="' + n[0] + '">' + icon(n[1]) + "<span>" + n[2] + "</span></button>"; }).join("");
     document.body.appendChild(nav);
+
+    var row = document.querySelector("#toolbar .tb-row"), picker = document.querySelector("#toolbar .edition-picker");
+    if (picker) picker.insertAdjacentHTML("afterend", '<div class="tb-group mob-barra-so"><button type="button" id="btnMobVars" class="icon-btn" title="Variáveis da edição" aria-label="Variáveis da edição">' + icon("calendar") + "</button></div>");
+    if (row) row.insertAdjacentHTML("beforeend", '<div class="tb-group mob-barra-so"><button type="button" id="btnMobOcultar" class="icon-btn" title="Esconder a barra de cima" aria-label="Esconder a barra de cima">' + icon("up") + "</button></div>");
+    var mostrar = document.createElement("button");
+    mostrar.type = "button";
+    mostrar.className = "mob-mostrar-barra no-print";
+    mostrar.id = "mobMostrarBarra";
+    mostrar.setAttribute("aria-label", "Mostrar a barra de cima");
+    mostrar.innerHTML = icon("down") + "<span>Barra</span>";
+    document.body.appendChild(mostrar);
 
     var fundo = document.createElement("div");
     fundo.className = "mob-fundo no-print";
@@ -9087,7 +9156,7 @@
     // Cabeçalho de "folha que sobe" nos painéis existentes (no computador não aparece)
     var cab = function (titulo, comSeg) {
       return '<div class="mob-sheet-head"><span class="mob-alca"></span>' +
-        (comSeg ? '<div class="mob-seg" role="tablist"><button type="button" data-mob-aba="props">Bloco</button><button type="button" data-mob-aba="estrutura">Estrutura e fontes</button></div>' : "<strong>" + titulo + "</strong>") +
+        (comSeg ? '<div class="mob-seg" role="tablist">' + MOB_ABAS.map(function (a) { return '<button type="button" role="tab" data-mob-aba="' + a[0] + '">' + a[1] + "</button>"; }).join("") + "</div>" : "<strong>" + titulo + "</strong>") +
         '<button type="button" class="mob-fechar" data-mob-act="fechar" aria-label="Fechar">' + icon("plus") + "</button></div>";
     };
     ["inspector", "structurePanel"].forEach(function (id) {
@@ -9117,11 +9186,14 @@
         return;
       }
       var aba = e.target.closest && e.target.closest("[data-mob-aba]");
-      if (aba) { document.documentElement.classList.toggle("mob-painel-estrutura", aba.dataset.mobAba === "estrutura"); return; }
+      if (aba) { mobAba(aba.dataset.mobAba); return; }
       var ac = e.target.closest && e.target.closest("[data-mob-acao]");
       if (ac) { mobAcao(ac.dataset.mobAcao); return; }
       if (e.target === fundo) { mobFechar(); return; }
-      if (e.target.closest && e.target.closest("#mobChip")) { document.documentElement.classList.remove("mob-painel-estrutura"); mobAbrir("painel"); }
+      if (e.target.closest && e.target.closest("#mobChip")) { mobAba("props"); mobAbrir("painel"); return; }
+      if (e.target.closest && e.target.closest("#btnMobVars")) { mobAbrir("vars"); return; }
+      if (e.target.closest && e.target.closest("#btnMobOcultar")) { mobBarra(true, true); return; }
+      if (e.target.closest && e.target.closest("#mobMostrarBarra")) { mobBarra(false, true); }
     });
     // Na captura (antes de a Pauta redesenhar a lista ou a folha reagir ao clique):
     document.addEventListener("click", function (e) {
@@ -9177,13 +9249,29 @@
       campo.dispatchEvent(new Event("input", { bubbles: true }));
     });
 
-    // Girar o celular: a folha volta a caber na largura.
+    // Girar o celular ou mudar a janela: revê o layout (no automático) e a
+    // folha volta a caber na largura.
     mob.largura = window.innerWidth;
     window.addEventListener("resize", function () {
       if (Math.abs(window.innerWidth - mob.largura) < 40) return; // teclado abrindo/fechando não conta
       mob.largura = window.innerWidth;
-      mobAjustarZoom();
+      var antes = celular();
+      if (layoutEscolhido() === "auto") mobAplicar();
+      if (celular() !== antes) {
+        if (celular()) mobAjustarZoom(); else if (wsSetZoom) wsSetZoom(1);
+        mobAoTrocarModo();
+      } else {
+        mobAjustarZoom();
+      }
     });
+    // Rolar para baixo esconde a barra de cima; rolar para cima mostra.
+    window.addEventListener("scroll", function () { mobRolagem(window.scrollY || 0, "janela"); }, { passive: true });
+    ["pautaView", "carrosselView"].forEach(function (id) {
+      var v = document.getElementById(id);
+      if (v) v.addEventListener("scroll", function () { mobRolagem(v.scrollTop, id); }, { passive: true });
+    });
+    try { if (localStorage.getItem(BARRA_KEY)) mobBarra(true, false); } catch (e) { /* barra visível */ }
+    mobPosicionarVars();
     if (window.MutationObserver) {
       var mo = new MutationObserver(mobAtualizarPonto);
       ["checkBadge", "pedidosBadge"].forEach(function (id) {
