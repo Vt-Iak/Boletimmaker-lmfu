@@ -1,0 +1,1566 @@
+{
+ "formato": "boletimMaker.pauta",
+ "versao": 1,
+ "geradoEm": "2026-12-05T19:24:17.835Z",
+ "cobertura": {
+  "inicio": "2026-11-30",
+  "fim": "2026-12-04"
+ },
+ "canais": [
+  "bcb.gov.br",
+  "ibge.gov.br",
+  "senado.leg.br",
+  "b3.com.br",
+  "reuters.com",
+  "infomoney.com.br",
+  "advisorperspectives.com",
+  "opovo.com.br",
+  "investing.com",
+  "finance.yahoo.com",
+  "agenciabrasil.ebc.com.br",
+  "valor.globo.com",
+  "estadao.com.br",
+  "folha.uol.com.br",
+  "g1.globo.com",
+  "cnnbrasil.com.br"
+ ],
+ "coleta": {
+  "origem": "github-actions",
+  "termo": null,
+  "descartadas": {
+   "foraDaLista": 0,
+   "foraDoPeriodo": 15,
+   "semData": 0,
+   "foraDoTema": 445,
+   "duplicadas": 0,
+   "acimaDoTeto": 123,
+   "repetidasNoTema": 0
+  },
+  "porCanal": {
+   "Banco Central do Brasil": {
+    "brutos": 20,
+    "aceitas": 6
+   },
+   "IBGE": {
+    "brutos": 24,
+    "aceitas": 24
+   },
+   "IFI/Senado": {
+    "brutos": 0,
+    "aceitas": 0
+   },
+   "B3": {
+    "brutos": 0,
+    "aceitas": 0
+   },
+   "Reuters": {
+    "brutos": 0,
+    "aceitas": 0
+   },
+   "InfoMoney": {
+    "brutos": 600,
+    "aceitas": 40,
+    "acimaDoTeto": 123
+   },
+   "Advisor Perspectives": {
+    "brutos": 20,
+    "aceitas": 11
+   },
+   "O Povo": {
+    "brutos": 0,
+    "aceitas": 0
+   },
+   "Investing.com": {
+    "brutos": 0,
+    "aceitas": 0
+   },
+   "Yahoo Finance": {
+    "brutos": 0,
+    "aceitas": 0
+   },
+   "Agência Brasil": {
+    "brutos": 0,
+    "aceitas": 0
+   },
+   "Valor Econômico": {
+    "brutos": 0,
+    "aceitas": 0
+   },
+   "Estadão": {
+    "brutos": 0,
+    "aceitas": 0
+   },
+   "Folha de S.Paulo": {
+    "brutos": 0,
+    "aceitas": 0
+   },
+   "g1": {
+    "brutos": 0,
+    "aceitas": 0
+   },
+   "CNN Brasil": {
+    "brutos": 0,
+    "aceitas": 0
+   }
+  },
+  "equilibrio": {
+   "maxPorCanalDia": 8,
+   "maxPorVeiculoTema": 3,
+   "participacao": {
+    "IBGE": {
+     "materias": 24,
+     "titulos": 5,
+     "frases": 9
+    },
+    "InfoMoney": {
+     "materias": 40,
+     "titulos": 4,
+     "frases": 9
+    },
+    "Banco Central do Brasil": {
+     "materias": 6,
+     "titulos": 1,
+     "frases": 1
+    },
+    "Advisor Perspectives": {
+     "materias": 11,
+     "titulos": 2,
+     "frases": 4
+    }
+   }
+  }
+ },
+ "temas": [
+  {
+   "id": "tema_1",
+   "titulo": "PIB recua 0,4% no terceiro trimestre, puxado pela queda nos Serviços",
+   "editoria": "BRASIL · ATIVIDADE",
+   "resumo": "Comércio recuou 1,3% no terceiro trimestre e foi a atividade que mais pesou na queda dos Serviços - Foto: Wilfredor/Wikimedia Commons O Produto Interno Bruto (PIB) do país recuou 0,4% no terceiro trimestre de 2026, frente ao segundo trimestre, na série... Produção industrial recua 0,2%; para economistas, retração em outubro mostra que a Selic em 13,75% freia a compra de máquinas, pressiona o caixa das fábricas e limita o crescimento em 2027.",
+   "resumoDe": [
+    "m_15",
+    "m_57"
+   ],
+   "resumoFrases": [
+    {
+     "texto": "Comércio recuou 1,3% no terceiro trimestre e foi a atividade que mais pesou na queda dos Serviços - Foto: Wilfredor/Wikimedia Commons O Produto Interno Bruto (PIB) do país recuou 0,4% no terceiro trimestre de 2026, frente ao segundo trimestre, na série...",
+     "de": "m_15"
+    },
+    {
+     "texto": "Produção industrial recua 0,2%; para economistas, retração em outubro mostra que a Selic em 13,75% freia a compra de máquinas, pressiona o caixa das fábricas e limita o crescimento em 2027.",
+     "de": "m_57"
+    }
+   ],
+   "relevancia": 3,
+   "veiculos": 2,
+   "fonteUnica": false,
+   "materias": [
+    {
+     "id": "m_15",
+     "canalId": "canal_ibge",
+     "veiculo": "IBGE",
+     "dominio": "ibge.gov.br",
+     "grupo": "oficial",
+     "prioridade": 2,
+     "titulo": "PIB recua 0,4% no terceiro trimestre, puxado pela queda nos Serviços",
+     "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48824-pib-recua-0-4-no-terceiro-trimestre-puxado-pela-queda-nos-servicos.html",
+     "linkConfirmado": true,
+     "publicadoEm": "2026-12-02",
+     "editoria": "BRASIL · ATIVIDADE",
+     "trecho": "Comércio recuou 1,3% no terceiro trimestre e foi a atividade que mais pesou na queda dos Serviços - Foto: Wilfredor/Wikimedia Commons O Produto Interno Bruto (PIB) do país recuou 0,4% no terceiro trimestre de 2026, frente ao segundo trimestre, na série..."
+    },
+    {
+     "id": "m_57",
+     "canalId": "canal_infomoney",
+     "veiculo": "InfoMoney",
+     "dominio": "infomoney.com.br",
+     "grupo": "br",
+     "prioridade": 6,
+     "titulo": "Indústria acumula quedas e vai a -0,2% em outubro, corta investimentos e ameaça PIB",
+     "url": "https://www.infomoney.com.br/economia/producao-industrial-outubro-queda-juros-investimentos/",
+     "linkConfirmado": true,
+     "publicadoEm": "2026-12-03",
+     "editoria": "BRASIL · ATIVIDADE",
+     "trecho": "Produção industrial recua 0,2%; para economistas, retração em outubro mostra que a Selic em 13,75% freia a compra de máquinas, pressiona o caixa das fábricas e limita o crescimento em 2027"
+    },
+    {
+     "id": "m_16",
+     "canalId": "canal_ibge",
+     "veiculo": "IBGE",
+     "dominio": "ibge.gov.br",
+     "grupo": "oficial",
+     "prioridade": 2,
+     "titulo": "PIB varia -0,4% no terceiro trimestre de 2026",
+     "url": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48823-pib-varia-0-4-no-terceiro-trimestre-de-2026.html",
+     "linkConfirmado": true,
+     "publicadoEm": "2026-12-02",
+     "editoria": "BRASIL · ATIVIDADE",
+     "trecho": "No terceiro trimestre de 2026, o Produto Interno Bruto (PIB) recuou 0,4% frente ao segundo trimestre de 2026, na série com ajuste sazonal. Pela ótica da produção, houve resultados positivos na Agropecuária (0,6%) e na Indústria (1,0%), enquanto os..."
+    },
+    {
+     "id": "m_47",
+     "canalId": "canal_infomoney",
+     "veiculo": "InfoMoney",
+     "dominio": "infomoney.com.br",
+     "grupo": "br",
+     "prioridade": 6,
+     "titulo": "PIB do 3º tri veio abaixo do esperado e afeta perspectivas para 2027, diz SPE",
+     "url": "https://www.infomoney.com.br/economia/pib-do-3o-tri-veio-abaixo-do-esperado-e-afeta-perspectivas-para-2027-diz-spe/",
+     "linkConfirmado": true,
+     "publicadoEm": "2026-12-02",
+     "editoria": "BRASIL · ATIVIDADE",
+     "trecho": "Secretaria de ​Política Econômica, do ministério da Fazenda, ressaltou que a queda do setor de serviços no trimestre frustrou sua expectativa, enquanto agropecuária e indústria surpreenderam favoravelmente"
+    }
+   ]
+  },
+  {
+   "id": "tema_2",
+   "titulo": "Mais de 240 produtores de dados estarão na abertura da conferência do IBGE em Natal no dia 8/12",
+   "editoria": "BRASIL · ATIVIDADE",
+   "resumo": "Maior evento internacional do IBGE, Conferência Nacional dos Agentes Produtores e Usuários de Dados (CONFEST/CONFEGE 2026), tem inscrições abertas para participação presencial até dia 06 de dezembro e podem ser feitas pela loja do IBGE, clicando neste... Com recorde de participação, servidores do IBGE estarão em atividades de debates, apresentações de pesquisas e reuniões com produtores e usuários do Brasil e do exterior; inscrições continuam abertas até 06 de dezembro pela loja do IBGE As atividades...",
+   "resumoDe": [
+    "m_11",
+    "m_19"
+   ],
+   "resumoFrases": [
+    {
+     "texto": "Maior evento internacional do IBGE, Conferência Nacional dos Agentes Produtores e Usuários de Dados (CONFEST/CONFEGE 2026), tem inscrições abertas para participação presencial até dia 06 de dezembro e podem ser feitas pela loja do IBGE, clicando neste...",
+     "de": "m_11"
+    },
+    {
+     "texto": "Com recorde de participação, servidores do IBGE estarão em atividades de debates, apresentações de pesquisas e reuniões com produtores e usuários do Brasil e do exterior; inscrições continuam abertas até 06 de dezembro pela loja do IBGE As atividades...",
+     "de": "m_19"
+    }
+   ],
+   "relevancia": 2,
+   "veiculos": 1,
+   "fonteUnica": true,
+   "materias": [
+    {
+     "id": "m_11",
+     "canalId": "canal_ibge",
+     "veiculo": "IBGE",
+     "dominio": "ibge.gov.br",
+     "grupo": "oficial",
+     "prioridade": 2,
+     "titulo": "Mais de 240 produtores de dados estarão na abertura da conferência do IBGE em Natal no dia 8/12",
+     "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48819-mais-de-240-produtores-de-dados-estarao-na-abertura-da-conferencia-do-ibge-em-natal-no-dia-8-12.html",
+     "linkConfirmado": true,
+     "publicadoEm": "2026-12-01",
+     "editoria": "BRASIL · ATIVIDADE",
+     "trecho": "Maior evento internacional do IBGE, Conferência Nacional dos Agentes Produtores e Usuários de Dados (CONFEST/CONFEGE 2026), tem inscrições abertas para participação presencial até dia 06 de dezembro e podem ser feitas pela loja do IBGE, clicando neste..."
+    },
+    {
+     "id": "m_19",
+     "canalId": "canal_ibge",
+     "veiculo": "IBGE",
+     "dominio": "ibge.gov.br",
+     "grupo": "oficial",
+     "prioridade": 2,
+     "titulo": "Mais de 170 servidores do IBGE estarão nas mesas, grupos temáticos e oficinas na conferência em Natal",
+     "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48895-mais-de-170-servidores-do-ibge-estarao-nas-mesas-grupos-tematicos-e-oficinas-na-conferencia-em-natal.html",
+     "linkConfirmado": true,
+     "publicadoEm": "2026-12-03",
+     "editoria": "BRASIL · ATIVIDADE",
+     "trecho": "Com recorde de participação, servidores do IBGE estarão em atividades de debates, apresentações de pesquisas e reuniões com produtores e usuários do Brasil e do exterior; inscrições continuam abertas até 06 de dezembro pela loja do IBGE As atividades..."
+    },
+    {
+     "id": "m_20",
+     "canalId": "canal_ibge",
+     "veiculo": "IBGE",
+     "dominio": "ibge.gov.br",
+     "grupo": "oficial",
+     "prioridade": 2,
+     "titulo": "IBGE divulga lista com mais de 80 palestrantes nas atividades regionais da conferência em Natal",
+     "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48897-ibge-divulga-lista-com-mais-de-80-palestrantes-nas-atividades-regionais-da-conferencia-em-natal.html",
+     "linkConfirmado": true,
+     "publicadoEm": "2026-12-03",
+     "editoria": "BRASIL · ATIVIDADE",
+     "trecho": "Mais de 80 palestrantes regionais já confirmaram presença na Conferência Nacional dos Agentes Produtores e Usuários de Dados (CONFEST/CONFEGE 2026), que acontecerá entre os dias 8, 9 e 10 de dezembro, em Natal (RN). Entre os palestrantes regionais..."
+    }
+   ]
+  },
+  {
+   "id": "tema_3",
+   "titulo": "Banco Central decreta Liquidação Extrajudicial de Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda (SCMEPP) e de Sociedade de Crédito Direto (SCD)",
+   "editoria": "BRASIL · POLÍTICA MONETÁRIA",
+   "resumo": "O Banco Central decretou hoje, 4 de dezembro de 2026, a liquidação extrajudicial da Conta Pronta Instituição de Pagamento Ltda.",
+   "resumoDe": [
+    "m_6"
+   ],
+   "resumoFrases": [
+    {
+     "texto": "O Banco Central decretou hoje, 4 de dezembro de 2026, a liquidação extrajudicial da Conta Pronta Instituição de Pagamento Ltda.",
+     "de": "m_6"
+    }
+   ],
+   "relevancia": 2,
+   "veiculos": 1,
+   "fonteUnica": true,
+   "materias": [
+    {
+     "id": "m_5",
+     "canalId": "canal_bcb",
+     "veiculo": "Banco Central do Brasil",
+     "dominio": "bcb.gov.br",
+     "grupo": "oficial",
+     "prioridade": 1,
+     "titulo": "Banco Central decreta Liquidação Extrajudicial de Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda (SCMEPP) e de Sociedade de Crédito Direto (SCD)",
+     "url": "https://www.bcb.gov.br//detalhenoticia/21344/nota",
+     "linkConfirmado": true,
+     "publicadoEm": "2026-12-04",
+     "editoria": "BRASIL · POLÍTICA MONETÁRIA",
+     "trecho": "<div class=\"ExternalClassE28A4579575D41C5A2A2FA5C93DFC81F\"><div>​O Banco Central decretou hoje, 4 de dezembro de 2026, a liquidação extrajudicial das duas entidades que compunham o conglomerado prudencial BMP: a BMP Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda…"
+    },
+    {
+     "id": "m_6",
+     "canalId": "canal_bcb",
+     "veiculo": "Banco Central do Brasil",
+     "dominio": "bcb.gov.br",
+     "grupo": "oficial",
+     "prioridade": 1,
+     "titulo": "Banco Central decreta liquidação extrajudicial da Conta Pronta Instituição de Pagamento Ltda.",
+     "url": "https://www.bcb.gov.br//detalhenoticia/21343/nota",
+     "linkConfirmado": true,
+     "publicadoEm": "2026-12-04",
+     "editoria": "BRASIL · POLÍTICA MONETÁRIA",
+     "trecho": "<div class=\"ExternalClassEED306053A7F4867B2F7B808385D67DC\"><div>O Banco Central decretou hoje, 4 de dezembro de 2026, a liquidação extrajudicial da Conta Pronta Instituição de Pagamento Ltda.<br></div><div><br></div><div>Na data-base de setembro de 2026, a Instituição detinha menos de 0,00015%…"
+    }
+   ]
+  },
+  {
+   "id": "tema_4",
+   "titulo": "Última semana de inscrições para a maior conferência latino-americana sobre dados e geociências",
+   "editoria": "BRASIL · ATIVIDADE",
+   "resumo": "Faltam poucos dias para garantir participação presencial na Conferência Nacional dos Agentes Produtores e Usuários de Dados (CONFEST/CONFEGE 2026), promovida pelo IBGE. Ao participar, os interessados poderão avaliar 21 temas e subtemas de bases de dados .",
+   "resumoDe": [
+    "m_7",
+    "m_10"
+   ],
+   "resumoFrases": [
+    {
+     "texto": "Faltam poucos dias para garantir participação presencial na Conferência Nacional dos Agentes Produtores e Usuários de Dados (CONFEST/CONFEGE 2026), promovida pelo IBGE.",
+     "de": "m_7"
+    },
+    {
+     "texto": "Ao participar, os interessados poderão avaliar 21 temas e subtemas de bases de dados .",
+     "de": "m_10"
+    }
+   ],
+   "relevancia": 2,
+   "veiculos": 1,
+   "fonteUnica": true,
+   "materias": [
+    {
+     "id": "m_7",
+     "canalId": "canal_ibge",
+     "veiculo": "IBGE",
+     "dominio": "ibge.gov.br",
+     "grupo": "oficial",
+     "prioridade": 2,
+     "titulo": "Última semana de inscrições para a maior conferência latino-americana sobre dados e geociências",
+     "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48808-ultima-semana-de-inscricoes-para-a-maior-conferencia-latino-americana-sobre-dados-e-geociencias-em-natal-rn.html",
+     "linkConfirmado": true,
+     "publicadoEm": "2026-11-30",
+     "editoria": "BRASIL · ATIVIDADE",
+     "trecho": "Faltam poucos dias para garantir participação presencial na Conferência Nacional dos Agentes Produtores e Usuários de Dados (CONFEST/CONFEGE 2026), promovida pelo IBGE. As inscrições gratuitas foram prorrogadas até 6 de dezembro para o evento, que..."
+    },
+    {
+     "id": "m_10",
+     "canalId": "canal_ibge",
+     "veiculo": "IBGE",
+     "dominio": "ibge.gov.br",
+     "grupo": "oficial",
+     "prioridade": 2,
+     "titulo": "Termina nesta semana consulta pública para definir prioridades de abertura de dados em 2027 e 2028",
+     "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48807-termina-nesta-semana-consulta-publica-para-definir-prioridades-de-abertura-de-dados-em-2027-e-2028.html",
+     "linkConfirmado": true,
+     "publicadoEm": "2026-11-30",
+     "editoria": "BRASIL · ATIVIDADE",
+     "trecho": "Ao participar, os interessados poderão avaliar 21 temas e subtemas de bases de dados . Foto: Reprodução Termina nesta semana, na sexta-feira (4), a consulta pública promovida pelo IBGE para identificar as demandas da sociedade por dados e subsidiar a..."
+    }
+   ]
+  },
+  {
+   "id": "tema_5",
+   "titulo": "Confest/Confege 2026 terá Cuidadoteca Infantil gratuita para ampliar participação de responsáveis por crianças",
+   "editoria": "BRASIL · ATIVIDADE",
+   "resumo": "Participar de uma conferência pode ser um desafio para quem tem crianças pequenas sob sua responsabilidade. O Espaço Gênero será um dos ambientes dedicados à discussão sobre a incorporação da perspectiva de gênero na produção de estatísticas e na formulação de políticas públicas durante a CONFEST/CONFEGE 2026.",
+   "resumoDe": [
+    "m_17",
+    "m_24"
+   ],
+   "resumoFrases": [
+    {
+     "texto": "Participar de uma conferência pode ser um desafio para quem tem crianças pequenas sob sua responsabilidade.",
+     "de": "m_17"
+    },
+    {
+     "texto": "O Espaço Gênero será um dos ambientes dedicados à discussão sobre a incorporação da perspectiva de gênero na produção de estatísticas e na formulação de políticas públicas durante a CONFEST/CONFEGE 2026.",
+     "de": "m_24"
+    }
+   ],
+   "relevancia": 2,
+   "veiculos": 1,
+   "fonteUnica": true,
+   "materias": [
+    {
+     "id": "m_17",
+     "canalId": "canal_ibge",
+     "veiculo": "IBGE",
+     "dominio": "ibge.gov.br",
+     "grupo": "oficial",
+     "prioridade": 2,
+     "titulo": "Confest/Confege 2026 terá Cuidadoteca Infantil gratuita para ampliar participação de responsáveis por crianças",
+     "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48874-confest-confege-2026-tera-cuidadoteca-infantil-gratuita-para-ampliar-participacao-de-responsaveis-por-criancas.html",
+     "linkConfirmado": true,
+     "publicadoEm": "2026-12-03",
+     "editoria": "BRASIL · ATIVIDADE",
+     "trecho": "Participar de uma conferência pode ser um desafio para quem tem crianças pequenas sob sua responsabilidade. A necessidade de conciliar horários escolares, disponibilidade de rede de apoio e compromissos profissionais frequentemente impede a presença de..."
+    },
+    {
+     "id": "m_24",
+     "canalId": "canal_ibge",
+     "veiculo": "IBGE",
+     "dominio": "ibge.gov.br",
+     "grupo": "oficial",
+     "prioridade": 2,
+     "titulo": "Espaço Gênero da CONFEST/CONFEGE 2026 debate produção estatística, equidade e as políticas públicas",
+     "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48915-espaco-genero-da-confest-confege-2026-debate-producao-estatistica-equidade-e-as-politicas-publicas.html",
+     "linkConfirmado": true,
+     "publicadoEm": "2026-12-04",
+     "editoria": "BRASIL · ATIVIDADE",
+     "trecho": "O Espaço Gênero será um dos ambientes dedicados à discussão sobre a incorporação da perspectiva de gênero na produção de estatísticas e na formulação de políticas públicas durante a CONFEST/CONFEGE 2026. A programação reunirá especialistas do Brasil e do..."
+    }
+   ]
+  },
+  {
+   "id": "tema_6",
+   "titulo": "IBGE lança classificação do Grau de Urbanização (DEGURBA) para comparação internacional urbana e rural",
+   "editoria": "BRASIL · ATIVIDADE",
+   "resumo": "Produto busca contribuir para uma compreensão mais abrangente das diferentes formas de ocupação do território. - Foto: Diogo Moreira/ Governo de São Paulo O Instituto Brasileiro de Geografia e Estatística (IBGE) lançou, nesta quinta-feira (03), o produto... O Instituto Brasileiro de Geografia e Estatística (IBGE) está com credenciamento aberto para profissionais de imprensa e comunicadores interessados em acompanhar e realizar a cobertura da Conferência Nacional dos Agentes Produtores e Usuários de Dados...",
+   "resumoDe": [
+    "m_23",
+    "m_30"
+   ],
+   "resumoFrases": [
+    {
+     "texto": "Produto busca contribuir para uma compreensão mais abrangente das diferentes formas de ocupação do território. - Foto: Diogo Moreira/ Governo de São Paulo O Instituto Brasileiro de Geografia e Estatística (IBGE) lançou, nesta quinta-feira (03), o produto...",
+     "de": "m_23"
+    },
+    {
+     "texto": "O Instituto Brasileiro de Geografia e Estatística (IBGE) está com credenciamento aberto para profissionais de imprensa e comunicadores interessados em acompanhar e realizar a cobertura da Conferência Nacional dos Agentes Produtores e Usuários de Dados...",
+     "de": "m_30"
+    }
+   ],
+   "relevancia": 2,
+   "veiculos": 1,
+   "fonteUnica": true,
+   "materias": [
+    {
+     "id": "m_23",
+     "canalId": "canal_ibge",
+     "veiculo": "IBGE",
+     "dominio": "ibge.gov.br",
+     "grupo": "oficial",
+     "prioridade": 2,
+     "titulo": "IBGE lança classificação do Grau de Urbanização (DEGURBA) para comparação internacional urbana e rural",
+     "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48839-degurba.html",
+     "linkConfirmado": true,
+     "publicadoEm": "2026-12-03",
+     "editoria": "BRASIL · ATIVIDADE",
+     "trecho": "Produto busca contribuir para uma compreensão mais abrangente das diferentes formas de ocupação do território. - Foto: Diogo Moreira/ Governo de São Paulo O Instituto Brasileiro de Geografia e Estatística (IBGE) lançou, nesta quinta-feira (03), o produto..."
+    },
+    {
+     "id": "m_30",
+     "canalId": "canal_ibge",
+     "veiculo": "IBGE",
+     "dominio": "ibge.gov.br",
+     "grupo": "oficial",
+     "prioridade": 2,
+     "titulo": "IBGE abre credenciamento para imprensa e comunicadores na conferência internacional em Natal",
+     "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48909-ibge-abre-credenciamento-para-imprensa-e-comunicadores-na-conferencia-internacional-em-natal.html",
+     "linkConfirmado": true,
+     "publicadoEm": "2026-12-04",
+     "editoria": "BRASIL · ATIVIDADE",
+     "trecho": "O Instituto Brasileiro de Geografia e Estatística (IBGE) está com credenciamento aberto para profissionais de imprensa e comunicadores interessados em acompanhar e realizar a cobertura da Conferência Nacional dos Agentes Produtores e Usuários de Dados..."
+    }
+   ]
+  },
+  {
+   "id": "tema_7",
+   "titulo": "Chicago PMI Expands for Third Straight Month",
+   "editoria": "EXTERIOR · ATIVIDADE",
+   "resumo": "The Chicago Purchasing Managers&rsquo; Index rose 2.1 points in November to 57.4, signaling an expansion in regional business activity for a third straight month. U.S. manufacturing expanded for a sixteenth straight month in November, however the growth eased to its lowest level in eight months.",
+   "resumoDe": [
+    "m_71",
+    "m_74"
+   ],
+   "resumoFrases": [
+    {
+     "texto": "The Chicago Purchasing Managers&rsquo; Index rose 2.1 points in November to 57.4, signaling an expansion in regional business activity for a third straight month.",
+     "de": "m_71"
+    },
+    {
+     "texto": "U.S. manufacturing expanded for a sixteenth straight month in November, however the growth eased to its lowest level in eight months.",
+     "de": "m_74"
+    }
+   ],
+   "relevancia": 1,
+   "veiculos": 1,
+   "fonteUnica": true,
+   "materias": [
+    {
+     "id": "m_71",
+     "canalId": "canal_advisorperspectives",
+     "veiculo": "Advisor Perspectives",
+     "dominio": "advisorperspectives.com",
+     "grupo": "intl",
+     "prioridade": 7,
+     "titulo": "Chicago PMI Expands for Third Straight Month",
+     "url": "https://www.advisorperspectives.com/dshort/updates/2026/11/30/chicago-pmi-november-2026?utm_source=dshort_feed&utm_medium=rss&utm_campaign=item_link",
+     "linkConfirmado": true,
+     "publicadoEm": "2026-11-30",
+     "editoria": "EXTERIOR · ATIVIDADE",
+     "trecho": "The Chicago Purchasing Managers&rsquo; Index rose 2.1 points in November to 57.4, signaling an expansion in regional business activity for a third straight month. The latest reading was higher than the projected 54.2."
+    },
+    {
+     "id": "m_74",
+     "canalId": "canal_advisorperspectives",
+     "veiculo": "Advisor Perspectives",
+     "dominio": "advisorperspectives.com",
+     "grupo": "intl",
+     "prioridade": 7,
+     "titulo": "S&P Global US Manufacturing PMI™: Growth Loses Further Momentum in November",
+     "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/01/sp-global-manufacturing-pmi-november-2026?utm_source=dshort_feed&utm_medium=rss&utm_campaign=item_link",
+     "linkConfirmado": true,
+     "publicadoEm": "2026-12-01",
+     "editoria": "EXTERIOR · ATIVIDADE",
+     "trecho": "U.S. manufacturing expanded for a sixteenth straight month in November, however the growth eased to its lowest level in eight months. The S&P Global PMI fell 1.1 points to 53.8 last month, falling short of the 54.5 forecast."
+    },
+    {
+     "id": "m_75",
+     "canalId": "canal_advisorperspectives",
+     "veiculo": "Advisor Perspectives",
+     "dominio": "advisorperspectives.com",
+     "grupo": "intl",
+     "prioridade": 7,
+     "titulo": "ISM Manufacturing PMI: Activity Expands for 11th Straight Month",
+     "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/01/ism-manufacturing-pmi-november-2026?utm_source=dshort_feed&utm_medium=rss&utm_campaign=item_link",
+     "linkConfirmado": true,
+     "publicadoEm": "2026-12-01",
+     "editoria": "EXTERIOR · ATIVIDADE",
+     "trecho": "The Institute for Supply Management (ISM) manufacturing purchasing managers index (PMI) came in at 55.4 in November, inching down from 55.5 in October and marking slightly slower growth. The latest reading was higher than the 55.0 forecast and is the index's eleventh straight month in expansion…"
+    }
+   ]
+  },
+  {
+   "id": "tema_8",
+   "titulo": "Dólar hoje sobe 1%, a R$ 5,57, em sessão com volatilidade; no mês, alta é de 2,28%",
+   "editoria": "BRASIL · CÂMBIO",
+   "resumo": "A definição da taxa Ptax de fim de mês ocorreu nesta segunda-feira, elevou a volatilidade na primeira metade da sessão. Uma das razões que explica a maior volatilidade nesta segunda foi a definição da taxa Ptax de fim de mês.",
+   "resumoDe": [
+    "m_37",
+    "m_38"
+   ],
+   "resumoFrases": [
+    {
+     "texto": "A definição da taxa Ptax de fim de mês ocorreu nesta segunda-feira, elevou a volatilidade na primeira metade da sessão.",
+     "de": "m_37"
+    },
+    {
+     "texto": "Uma das razões que explica a maior volatilidade nesta segunda foi a definição da taxa Ptax de fim de mês.",
+     "de": "m_38"
+    }
+   ],
+   "relevancia": 1,
+   "veiculos": 1,
+   "fonteUnica": true,
+   "materias": [
+    {
+     "id": "m_37",
+     "canalId": "canal_infomoney",
+     "veiculo": "InfoMoney",
+     "dominio": "infomoney.com.br",
+     "grupo": "br",
+     "prioridade": 6,
+     "titulo": "Dólar hoje sobe 1%, a R$ 5,57, em sessão com volatilidade; no mês, alta é de 2,28%",
+     "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-30112026/",
+     "linkConfirmado": true,
+     "publicadoEm": "2026-11-30",
+     "editoria": "BRASIL · CÂMBIO",
+     "trecho": "A definição da taxa Ptax de fim de mês ocorreu nesta segunda-feira, elevou a volatilidade na primeira metade da sessão"
+    },
+    {
+     "id": "m_38",
+     "canalId": "canal_infomoney",
+     "veiculo": "InfoMoney",
+     "dominio": "infomoney.com.br",
+     "grupo": "br",
+     "prioridade": 6,
+     "titulo": "O que explica a alta do dólar em sessão de avanço do Ibovespa?",
+     "url": "https://www.infomoney.com.br/mercados/o-que-explica-a-alta-do-dolar-em-sessao-de-alta-do-ibovespa/",
+     "linkConfirmado": true,
+     "publicadoEm": "2026-11-30",
+     "editoria": "BRASIL · CÂMBIO",
+     "trecho": "Uma das razões que explica a maior volatilidade nesta segunda foi a definição da taxa Ptax de fim de mês"
+    }
+   ]
+  },
+  {
+   "id": "tema_9",
+   "titulo": "Alcolumbre restringe opções de Lula para vaga no STF a dois nomes, diz jornal",
+   "editoria": "BRASIL · POLÍTICA",
+   "resumo": "Presidente do Senado considera que apenas Luis Felipe Salomão e Ney Bello teriam votos para aprovação; resistências levam Lula a adiar escolha. Encontro fora da agenda oficial contou com a participação de Camilo Santana e tratou de novas medidas de ajuste fiscal; presidente e senador seguem sem consenso sobre nome para o Supremo.",
+   "resumoDe": [
+    "m_39",
+    "m_49"
+   ],
+   "resumoFrases": [
+    {
+     "texto": "Presidente do Senado considera que apenas Luis Felipe Salomão e Ney Bello teriam votos para aprovação; resistências levam Lula a adiar escolha.",
+     "de": "m_39"
+    },
+    {
+     "texto": "Encontro fora da agenda oficial contou com a participação de Camilo Santana e tratou de novas medidas de ajuste fiscal; presidente e senador seguem sem consenso sobre nome para o Supremo.",
+     "de": "m_49"
+    }
+   ],
+   "relevancia": 1,
+   "veiculos": 1,
+   "fonteUnica": true,
+   "materias": [
+    {
+     "id": "m_39",
+     "canalId": "canal_infomoney",
+     "veiculo": "InfoMoney",
+     "dominio": "infomoney.com.br",
+     "grupo": "br",
+     "prioridade": 6,
+     "titulo": "Alcolumbre restringe opções de Lula para vaga no STF a dois nomes, diz jornal",
+     "url": "https://www.infomoney.com.br/politica/alcolumbre-restringe-opcoes-de-lula-para-vaga-no-stf-a-dois-nomes-diz-jornal/",
+     "linkConfirmado": true,
+     "publicadoEm": "2026-12-01",
+     "editoria": "BRASIL · POLÍTICA",
+     "trecho": "Presidente do Senado considera que apenas Luis Felipe Salomão e Ney Bello teriam votos para aprovação; resistências levam Lula a adiar escolha"
+    },
+    {
+     "id": "m_49",
+     "canalId": "canal_infomoney",
+     "veiculo": "InfoMoney",
+     "dominio": "infomoney.com.br",
+     "grupo": "br",
+     "prioridade": 6,
+     "titulo": "Lula se reúne com Alcolumbre para discutir agenda e adia indicação ao STF para 2027",
+     "url": "https://www.infomoney.com.br/politica/lula-se-reune-com-alcolumbre-para-discutir-agenda-e-adia-indicacao-ao-stf-para-2027/",
+     "linkConfirmado": true,
+     "publicadoEm": "2026-12-02",
+     "editoria": "BRASIL · POLÍTICA",
+     "trecho": "Encontro fora da agenda oficial contou com a participação de Camilo Santana e tratou de novas medidas de ajuste fiscal; presidente e senador seguem sem consenso sobre nome para o Supremo"
+    }
+   ]
+  },
+  {
+   "id": "tema_10",
+   "titulo": "Dólar hoje sobe a R$ 5,68, após notícia sobre recuo em discussão de gastos do governo",
+   "editoria": "BRASIL · CÂMBIO",
+   "resumo": "Na quarta-feira o dólar à vista encerrou a sessão com variação positiva de apenas 0,01%, a R$5,5872. Moeda acompanha o movimento externo enquanto investidores avaliam os dados do PIB brasileiro no terceiro trimestre e monitoram os leilões de linha e de swap cambial do Banco Central.",
+   "resumoDe": [
+    "m_61",
+    "m_50"
+   ],
+   "resumoFrases": [
+    {
+     "texto": "Na quarta-feira o dólar à vista encerrou a sessão com variação positiva de apenas 0,01%, a R$5,5872.",
+     "de": "m_61"
+    },
+    {
+     "texto": "Moeda acompanha o movimento externo enquanto investidores avaliam os dados do PIB brasileiro no terceiro trimestre e monitoram os leilões de linha e de swap cambial do Banco Central.",
+     "de": "m_50"
+    }
+   ],
+   "relevancia": 1,
+   "veiculos": 1,
+   "fonteUnica": true,
+   "materias": [
+    {
+     "id": "m_61",
+     "canalId": "canal_infomoney",
+     "veiculo": "InfoMoney",
+     "dominio": "infomoney.com.br",
+     "grupo": "br",
+     "prioridade": 6,
+     "titulo": "Dólar hoje sobe a R$ 5,68, após notícia sobre recuo em discussão de gastos do governo",
+     "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-03122026/",
+     "linkConfirmado": true,
+     "publicadoEm": "2026-12-03",
+     "editoria": "BRASIL · CÂMBIO",
+     "trecho": "Na quarta-feira o dólar à vista encerrou a sessão com variação positiva de apenas 0,01%, a R$5,5872"
+    },
+    {
+     "id": "m_50",
+     "canalId": "canal_infomoney",
+     "veiculo": "InfoMoney",
+     "dominio": "infomoney.com.br",
+     "grupo": "br",
+     "prioridade": 6,
+     "titulo": "Dólar hoje encerra dia estável em sessão sem maiores gatilhos, após divulgação de PIB",
+     "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-02122026/",
+     "linkConfirmado": true,
+     "publicadoEm": "2026-12-02",
+     "editoria": "BRASIL · CÂMBIO",
+     "trecho": "Moeda acompanha o movimento externo enquanto investidores avaliam os dados do PIB brasileiro no terceiro trimestre e monitoram os leilões de linha e de swap cambial do Banco Central"
+    }
+   ]
+  },
+  {
+   "id": "tema_11",
+   "titulo": "Ibovespa fecha com leve queda, mas perde mais de 3% na semana; dólar sobe a R$ 5,70",
+   "editoria": "BRASIL · BOLSA",
+   "resumo": "Índices nos EUA terminam em baixa, com preocupações com ações de IA. No mercado doméstico, a cautela fiscal continuou limitando uma recuperação mais consistente do índice, que acumulou perdas na semana.",
+   "resumoDe": [
+    "m_68",
+    "m_69"
+   ],
+   "resumoFrases": [
+    {
+     "texto": "Índices nos EUA terminam em baixa, com preocupações com ações de IA.",
+     "de": "m_68"
+    },
+    {
+     "texto": "No mercado doméstico, a cautela fiscal continuou limitando uma recuperação mais consistente do índice, que acumulou perdas na semana.",
+     "de": "m_69"
+    }
+   ],
+   "relevancia": 1,
+   "veiculos": 1,
+   "fonteUnica": true,
+   "materias": [
+    {
+     "id": "m_68",
+     "canalId": "canal_infomoney",
+     "veiculo": "InfoMoney",
+     "dominio": "infomoney.com.br",
+     "grupo": "br",
+     "prioridade": 6,
+     "titulo": "Ibovespa fecha com leve queda, mas perde mais de 3% na semana; dólar sobe a R$ 5,70",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-04122026/",
+     "linkConfirmado": true,
+     "publicadoEm": "2026-12-04",
+     "editoria": "BRASIL · BOLSA",
+     "trecho": "Índices nos EUA terminam em baixa, com preocupações com ações de IA"
+    },
+    {
+     "id": "m_69",
+     "canalId": "canal_infomoney",
+     "veiculo": "InfoMoney",
+     "dominio": "infomoney.com.br",
+     "grupo": "br",
+     "prioridade": 6,
+     "titulo": "Ibovespa tem leve baixa nesta 6ª entre payroll e cautela fiscal e cai 3,5% na semana",
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-sobe-com-corte-de-vagas-nos-eua-mas-temor-fiscal-no-brasil-limita-avanco/",
+     "linkConfirmado": true,
+     "publicadoEm": "2026-12-04",
+     "editoria": "BRASIL · BOLSA",
+     "trecho": "No mercado doméstico, a cautela fiscal continuou limitando uma recuperação mais consistente do índice, que acumulou perdas na semana"
+    }
+   ]
+  },
+  {
+   "id": "tema_12",
+   "titulo": "S&P Global Services PMI: Growth Slows Again in November",
+   "editoria": "EXTERIOR · ATIVIDADE",
+   "resumo": "Services Purchasing Managers' Index (PMI) from S&P Global fell 2.3 points to 53.8, indicating slower growth in service sector activity. The Institute for Supply Management (ISM) released its November Services Purchasing Managers' Index (PMI), with the headline composite index reaching its highest level in nine months at 55.8.",
+   "resumoDe": [
+    "m_77",
+    "m_78"
+   ],
+   "resumoFrases": [
+    {
+     "texto": "Services Purchasing Managers' Index (PMI) from S&P Global fell 2.3 points to 53.8, indicating slower growth in service sector activity.",
+     "de": "m_77"
+    },
+    {
+     "texto": "The Institute for Supply Management (ISM) released its November Services Purchasing Managers' Index (PMI), with the headline composite index reaching its highest level in nine months at 55.8.",
+     "de": "m_78"
+    }
+   ],
+   "relevancia": 1,
+   "veiculos": 1,
+   "fonteUnica": true,
+   "materias": [
+    {
+     "id": "m_77",
+     "canalId": "canal_advisorperspectives",
+     "veiculo": "Advisor Perspectives",
+     "dominio": "advisorperspectives.com",
+     "grupo": "intl",
+     "prioridade": 7,
+     "titulo": "S&P Global Services PMI: Growth Slows Again in November",
+     "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/03/sp-global-services-pmi-november-2026?utm_source=dshort_feed&utm_medium=rss&utm_campaign=item_link",
+     "linkConfirmado": true,
+     "publicadoEm": "2026-12-03",
+     "editoria": "EXTERIOR · ATIVIDADE",
+     "trecho": "The June U.S. Services Purchasing Managers' Index (PMI) from S&P Global fell 2.3 points to 53.8, indicating slower growth in service sector activity. The latest reading was below the forecast of 54.7 and marked the weakest expansion in five months."
+    },
+    {
+     "id": "m_78",
+     "canalId": "canal_advisorperspectives",
+     "veiculo": "Advisor Perspectives",
+     "dominio": "advisorperspectives.com",
+     "grupo": "intl",
+     "prioridade": 7,
+     "titulo": "ISM Services PMI: Continued Expansion in November",
+     "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/03/ism-services-pmi-november-2026?utm_source=dshort_feed&utm_medium=rss&utm_campaign=item_link",
+     "linkConfirmado": true,
+     "publicadoEm": "2026-12-03",
+     "editoria": "EXTERIOR · ATIVIDADE",
+     "trecho": "The Institute for Supply Management (ISM) released its November Services Purchasing Managers' Index (PMI), with the headline composite index reaching its highest level in nine months at 55.8. This was higher than the forecast of 54.5 and keeps the index in expansion territory for a 29th consecutive…"
+    }
+   ]
+  }
+ ],
+ "avulsas": [
+  {
+   "id": "m_1",
+   "canalId": "canal_bcb",
+   "veiculo": "Banco Central do Brasil",
+   "dominio": "bcb.gov.br",
+   "grupo": "oficial",
+   "prioridade": 1,
+   "titulo": "BC divulga Estatísticas Fiscais à imprensa",
+   "url": "https://www.bcb.gov.br//detalhenoticia/21339/nota",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-11-30",
+   "editoria": "BRASIL · POLÍTICA MONETÁRIA",
+   "trecho": "<div class=\"ExternalClass8A71AB8A21034194AFE12FE897AEC955\"><p><a href=\"/estatisticas/estatisticasfiscais\" target=\"_blank\">Clique​</a>​​​​​​​​ para acessar as Estatísticas Fiscais com os dados atualizados até outubro de 2026.​​<br></p></div>"
+  },
+  {
+   "id": "m_2",
+   "canalId": "canal_bcb",
+   "veiculo": "Banco Central do Brasil",
+   "dominio": "bcb.gov.br",
+   "grupo": "oficial",
+   "prioridade": 1,
+   "titulo": "BC divulga Ata da 67ª reunião do Comef",
+   "url": "https://www.bcb.gov.br//detalhenoticia/21340/nota",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-02",
+   "editoria": "BRASIL · POLÍTICA MONETÁRIA",
+   "trecho": "<div class=\"ExternalClassCCA9D8E516B1429291EDE7B347C47F9E\"><div>O Banco Central divulgou a Ata da 67ª reunião do Comef, realizada nos dias 24 e 25 de novembro de 2026.</div><div><br></div><div><a href=\"/publicacoes/atascomef\">Clique</a>​ para ter acesso à íntegra da Ata.<br></div><div><a…"
+  },
+  {
+   "id": "m_3",
+   "canalId": "canal_bcb",
+   "veiculo": "Banco Central do Brasil",
+   "dominio": "bcb.gov.br",
+   "grupo": "oficial",
+   "prioridade": 1,
+   "titulo": "BC publica Pesquisa de Estabilidade Financeira (PEF)",
+   "url": "https://www.bcb.gov.br//detalhenoticia/21341/nota",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-03",
+   "editoria": "BRASIL · POLÍTICA MONETÁRIA",
+   "trecho": "<div class=\"ExternalClass5946908E145E4423A2819A19457C5A71\"><p>​<a href=\"/publicacoes/pef\" target=\"_blank\">Clique​</a>​ para ver a Pesquisa de Estabilidade Financeira (PEF), publicada pelo Banco Central do Brasil.​<br></p></div>"
+  },
+  {
+   "id": "m_4",
+   "canalId": "canal_bcb",
+   "veiculo": "Banco Central do Brasil",
+   "dominio": "bcb.gov.br",
+   "grupo": "oficial",
+   "prioridade": 1,
+   "titulo": "BC aprova aperfeiçoamentos nas regras do Sistema de Pagamentos Brasileiro",
+   "url": "https://www.bcb.gov.br//detalhenoticia/21342/nota",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-03",
+   "editoria": "BRASIL · POLÍTICA MONETÁRIA",
+   "trecho": "<div class=\"ExternalClassA3C00399E8FA4386B6A2494C8E4DF14F\"><p><span style=\"font-family:-apple-system, blinkmacsystemfont, \"segoe ui\", system-ui, \"apple color emoji\", \"segoe ui emoji\", \"segoe ui web\", sans-serif;font-size:14px;white-space:pre-wrap;\"></span></p><div><div><div><div>O Banco Central…"
+  },
+  {
+   "id": "m_8",
+   "canalId": "canal_ibge",
+   "veiculo": "IBGE",
+   "dominio": "ibge.gov.br",
+   "grupo": "oficial",
+   "prioridade": 2,
+   "titulo": "Com inclusão de nova área, IPCA e INPC atualizam suas cestas",
+   "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48806-com-inclusao-de-nova-area-ipca-e-inpc-atualizam-suas-cestas.html",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-11-30",
+   "editoria": "BRASIL · INFLAÇÃO",
+   "trecho": "A nova estrutura incorpora mudanças observadas nos gastos das famílias. - Foto: Pexels O Instituto Brasileiro de Geografia e Estatística (IBGE) apresentou, nesta segunda-feira (30), as novas estruturas de ponderação do Sistema Nacional de Índices de..."
+  },
+  {
+   "id": "m_9",
+   "canalId": "canal_ibge",
+   "veiculo": "IBGE",
+   "dominio": "ibge.gov.br",
+   "grupo": "oficial",
+   "prioridade": 2,
+   "titulo": "Novo modelo do IBGE amplia precisão na conversão de altitudes para usuários da geoinformação",
+   "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48789-novo-modelo-do-ibge-amplia-precisao-na-conversao-de-altitudes-para-usuarios-da-geoinformacao.html",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-11-30",
+   "editoria": "BRASIL · ATIVIDADE",
+   "trecho": "Nem todas as altitudes são medidas da mesma forma. - Foto: Brasil Escola O IBGE lançou, nesta segunda-feira (30), o hgeoHNOR2025, novo modelo de conversão de altitudes que traz avanços na precisão dos cálculos utilizados pela comunidade da geoinformação...."
+  },
+  {
+   "id": "m_12",
+   "canalId": "canal_ibge",
+   "veiculo": "IBGE",
+   "dominio": "ibge.gov.br",
+   "grupo": "oficial",
+   "prioridade": 2,
+   "titulo": "Segurança alimentar e nutricional no Ceará é tema de evento do Ipece sobre a POF 2024/2025",
+   "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48825-seguranca-alimentar-e-nutricional-no-ceara-e-tema-de-evento-do-ipece-sobre-a-pof-2024-2025.html",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-01",
+   "editoria": "BRASIL · ATIVIDADE",
+   "trecho": "Evento da POF 2024-2025 no Ceará aconteceu no Auditório do IPECE. Foto: Ascom/IPECE Os primeiros resultados da Pesquisa de Orçamentos Familiares (POF 2024-2025) revelam que a despesa média mensal das famílias no Ceará é de R$ 4.925,73, liderada pela..."
+  },
+  {
+   "id": "m_13",
+   "canalId": "canal_ibge",
+   "veiculo": "IBGE",
+   "dominio": "ibge.gov.br",
+   "grupo": "oficial",
+   "prioridade": 2,
+   "titulo": "IBGE apresenta ao Ministério do Meio Ambiente iniciativas de informação ambiental e projeções climáticas",
+   "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48815-ibge-apresenta-ao-ministerio-do-meio-ambiente-iniciativas-de-informacao-ambiental-e-projecoes-climaticas.html",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-01",
+   "editoria": "BRASIL · ATIVIDADE",
+   "trecho": "Em Brasília, a reunião realizada no dia 30 de novembro, na sede do Ministério do Meio Ambiente e Mudança do Clima (MMA), tratou das iniciativas desenvolvidas pelo IBGE relacionadas ao conhecimento dos biomas brasileiros e à análise dos impactos das..."
+  },
+  {
+   "id": "m_14",
+   "canalId": "canal_ibge",
+   "veiculo": "IBGE",
+   "dominio": "ibge.gov.br",
+   "grupo": "oficial",
+   "prioridade": 2,
+   "titulo": "Live tira dúvidas sobre Competição Internacional de Pôsteres Estatísticos, inscrições seguem até 31/12",
+   "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48866-live-tira-duvidas-sobre-competicao-internacional-de-posteres-estatisticos-inscricoes-seguem-ate-31-12.html",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-02",
+   "editoria": "BRASIL · ATIVIDADE",
+   "trecho": "Bianca Walsh e Marcos Balster explicaram como funciona a competição. - Foto: Marcos Filipe Sousa Estudantes e professores da Educação Básica e do Ensino Superior têm até 31 de dezembro de 2026 para se inscrever na etapa brasileira da Competição..."
+  },
+  {
+   "id": "m_18",
+   "canalId": "canal_ibge",
+   "veiculo": "IBGE",
+   "dominio": "ibge.gov.br",
+   "grupo": "oficial",
+   "prioridade": 2,
+   "titulo": "IBGE estreia podcast \"Segundo o IBGE\" e lança série sobre pessoas com deficiência",
+   "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48891-ibge-estreia-podcast-segundo-o-ibge-e-lanca-serie-sobre-pessoas-com-deficiencia.html",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-03",
+   "editoria": "BRASIL · ATIVIDADE",
+   "trecho": "Podcast tem como proposta aproximar a sociedade das informações produzidas pelo Instituto. - Arte: Licia Rubinstein O IBGE estreia nesta quinta-feira (3), Dia Internacional da Pessoa com Deficiência, o \"Segundo o IBGE\", podcast oficial da instituição. O..."
+  },
+  {
+   "id": "m_21",
+   "canalId": "canal_ibge",
+   "veiculo": "IBGE",
+   "dominio": "ibge.gov.br",
+   "grupo": "oficial",
+   "prioridade": 2,
+   "titulo": "Indústria nacional tem variação negativa de -0,2% em outubro e acumula 0,1% em 2026",
+   "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48864-industria-nacional-tem-variacao-negativa-de-0-2-em-outubro-e-acumula-0-1-em-2026.html",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-03",
+   "editoria": "BRASIL · ATIVIDADE",
+   "trecho": "Setor de metalurgia teve maior impacto negativo na margem - Foto: Gilson Abreu/AEN A produção industrial teve variação negativa de 0,2% na comparação com setembro, permanecendo com o comportamento negativo desde maio deste ano. Os dados são da Pesquisa..."
+  },
+  {
+   "id": "m_22",
+   "canalId": "canal_ibge",
+   "veiculo": "IBGE",
+   "dominio": "ibge.gov.br",
+   "grupo": "oficial",
+   "prioridade": 2,
+   "titulo": "Produção industrial varia -0,2% em outubro",
+   "url": "http://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48863-producao-industrial-varia-0-2-em-outubro-de2026.html",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-03",
+   "editoria": "BRASIL · ATIVIDADE",
+   "trecho": "Em outubro de 2026, a produção industrial nacional teve variação negativa de -0,2% frente a setembro, permanecendo com o comportamento predominantemente negativo desde maio de 2026, período em que acumulou perda de 4,5%. Em relação a outubro de 2025, o..."
+  },
+  {
+   "id": "m_25",
+   "canalId": "canal_ibge",
+   "veiculo": "IBGE",
+   "dominio": "ibge.gov.br",
+   "grupo": "oficial",
+   "prioridade": 2,
+   "titulo": "Brasil tira 3,4 milhões de pessoas da pobreza em 2025; taxa cai para 24,8%",
+   "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48865-brasil-tira-3-4-milhoes-de-pessoas-da-pobreza-em-2025-taxa-cai-para-24-8.html",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-04",
+   "editoria": "BRASIL · ATIVIDADE",
+   "trecho": "Na hipótese de não existirem benefícios de programas sociais, a taxa de extrema pobreza teria sido de 11% e de pobreza seria de 30,1% em 2025. - Foto: Pexels De acordo com a atualização das linhas de pobreza e extrema pobreza definidas pelo Banco..."
+  },
+  {
+   "id": "m_26",
+   "canalId": "canal_ibge",
+   "veiculo": "IBGE",
+   "dominio": "ibge.gov.br",
+   "grupo": "oficial",
+   "prioridade": 2,
+   "titulo": "Quase 4 em cada 10 trabalhadores com ensino superior exercem ocupações que não exigem essa formação",
+   "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48859-quase-4-em-cada-10-trabalhadores-com-ensino-superior-exercem-ocupacoes-que-nao-exigem-essa-formacao.html",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-04",
+   "editoria": "BRASIL · ATIVIDADE",
+   "trecho": "A sobreeducação ocorre quando uma pessoa possui ensino superior completo, mas trabalha em ocupações para as quais esse nível de escolaridade não costuma ser requerido - Foto: Pexels A expansão da escolaridade da população brasileira nas últimas décadas..."
+  },
+  {
+   "id": "m_27",
+   "canalId": "canal_ibge",
+   "veiculo": "IBGE",
+   "dominio": "ibge.gov.br",
+   "grupo": "oficial",
+   "prioridade": 2,
+   "titulo": "Taxa de jovens que não estudam nem trabalham é a menor desde 2012; desigualdade de gênero persiste",
+   "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48858-taxa-de-jovens-que-nao-estudam-nem-trabalham-e-a-menor-desde-2012-desigualdade-de-genero-persiste.html",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-04",
+   "editoria": "BRASIL · ATIVIDADE",
+   "trecho": "Uma em cada quatro mulheres jovens (25,0%) estava fora da escola e do mercado de trabalho, quase o dobro dos homens (13,5%) - Foto: Pexels O número de jovens brasileiros que não estudam e não estão ocupados atingiu, em 2025, o menor patamar desde o..."
+  },
+  {
+   "id": "m_28",
+   "canalId": "canal_ibge",
+   "veiculo": "IBGE",
+   "dominio": "ibge.gov.br",
+   "grupo": "oficial",
+   "prioridade": 2,
+   "titulo": "IBGE divulga lista de participantes internacionais na conferência em Natal",
+   "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48898-ibge-divulga-lista-de-participantes-internacionais-na-conferencia-em-natal.html",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-04",
+   "editoria": "BRASIL · ATIVIDADE",
+   "trecho": "Mais de 80 palestrantes internacionais já confirmaram presença na Conferência Nacional dos Agentes Produtores e Usuários de Dados (CONFEST/CONFEGE 2026), que acontecerá entre os dias 8, 9 e 10 de dezembro, em Natal (RN). Entre os palestrantes..."
+  },
+  {
+   "id": "m_29",
+   "canalId": "canal_ibge",
+   "veiculo": "IBGE",
+   "dominio": "ibge.gov.br",
+   "grupo": "oficial",
+   "prioridade": 2,
+   "titulo": "Carreta do SUS oferecerá consultas e exames para mulheres durante conferência do IBGE",
+   "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48908-carreta-do-sus-oferecera-consultas-e-exames-para-mulheres-durante-conferencia-do-ibge.html",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-04",
+   "editoria": "BRASIL · ATIVIDADE",
+   "trecho": "Mulheres da Grande Natal terão acesso a consultas especializadas e exames gratuitos por meio da carreta de saúde da mulher do programa Agora Tem Especialistas, do Ministério da Saúde. A unidade móvel estará na Conferência Nacional dos Agentes Produtores..."
+  },
+  {
+   "id": "m_31",
+   "canalId": "canal_infomoney",
+   "veiculo": "InfoMoney",
+   "dominio": "infomoney.com.br",
+   "grupo": "br",
+   "prioridade": 6,
+   "titulo": "Vai ter segundo turno no Rio? STF julga nesta sexta disputa entre Paes e Ruas",
+   "url": "https://www.infomoney.com.br/politica/vai-ter-segundo-turno-no-rio-stf-julga-nesta-sexta-disputa-entre-paes-e-ruas/",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-11-30",
+   "editoria": "BRASIL · POLÍTICA",
+   "trecho": "Supremo analisará recurso do PSD contra decisão que garantiu vitória de Douglas Ruas no primeiro turno; diplomação está marcada para 18 de dezembro"
+  },
+  {
+   "id": "m_32",
+   "canalId": "canal_infomoney",
+   "veiculo": "InfoMoney",
+   "dominio": "infomoney.com.br",
+   "grupo": "br",
+   "prioridade": 6,
+   "titulo": "Lula cumprimenta Alberto Núñez Feijóo pela vitória nas eleições da Espanha",
+   "url": "https://www.infomoney.com.br/mundo/lula-cumprimenta-alberto-nunez-feijoo-pela-vitoria-nas-eleicoes-da-espanha/",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-11-30",
+   "editoria": "BRASIL · POLÍTICA",
+   "trecho": "Feijóo é o favorito para chefiar o próximo governo da Espanha porque seu partido, em aliança com o Vox, conquistou nove assentos a mais do que os 176 necessários para obter maioria absoluta no Congresso"
+  },
+  {
+   "id": "m_33",
+   "canalId": "canal_infomoney",
+   "veiculo": "InfoMoney",
+   "dominio": "infomoney.com.br",
+   "grupo": "br",
+   "prioridade": 6,
+   "titulo": "Morre Eunício Oliveira, ex-presidente do Senado, aos 74 anos",
+   "url": "https://www.infomoney.com.br/politica/morre-eunicio-oliveira-ex-presidente-do-senado-aos-74-anos/",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-11-30",
+   "editoria": "BRASIL · POLÍTICA",
+   "trecho": "Velório será na terça-feira (1º) no Salão Negro do Congresso Nacional"
+  },
+  {
+   "id": "m_34",
+   "canalId": "canal_infomoney",
+   "veiculo": "InfoMoney",
+   "dominio": "infomoney.com.br",
+   "grupo": "br",
+   "prioridade": 6,
+   "titulo": "Ainda dá tempo de Lula aprovar um novo ministro do STF em 2026? Entenda os obstáculos",
+   "url": "https://www.infomoney.com.br/politica/ainda-da-tempo-de-lula-aprovar-um-novo-ministro-do-stf-em-2026-entenda-os-obstaculos/",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-11-30",
+   "editoria": "BRASIL · POLÍTICA",
+   "trecho": "Senado terá apenas três reuniões da CCJ antes do recesso; indefinição sobre o indicado e resistência política aumentam chances de votação ficar para 2027"
+  },
+  {
+   "id": "m_35",
+   "canalId": "canal_infomoney",
+   "veiculo": "InfoMoney",
+   "dominio": "infomoney.com.br",
+   "grupo": "br",
+   "prioridade": 6,
+   "titulo": "Petrobras (PETR4): ações estão ficando para trás na preferência do mercado?",
+   "url": "https://www.infomoney.com.br/mercados/petrobras-petr3-petr4-acoes-estao-ficando-para-tras-na-preferencia-do-mercado/",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-11-30",
+   "editoria": "BRASIL · BOLSA",
+   "trecho": "Plano bilionário, dúvidas sobre alocação de capital e alternativas como a PRIO levam analistas a revisar o espaço da estatal entre as favoritas do setor"
+  },
+  {
+   "id": "m_36",
+   "canalId": "canal_infomoney",
+   "veiculo": "InfoMoney",
+   "dominio": "infomoney.com.br",
+   "grupo": "br",
+   "prioridade": 6,
+   "titulo": "Dívida pública sobe a 83,7% do PIB; setor tem superávit de R$ 49,1 bi em outubro",
+   "url": "https://www.infomoney.com.br/economia/divida-publica-sobe-a-837-do-pib-setor-tem-superavit-de-r-491-bi-em-outubro/",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-11-30",
+   "editoria": "BRASIL · FISCAL",
+   "trecho": "Endividamento do país chega a R$ 11,3 trilhões. Despesas com juros somam R$ 1,2 trilhão nos últimos 12 meses"
+  },
+  {
+   "id": "m_40",
+   "canalId": "canal_infomoney",
+   "veiculo": "InfoMoney",
+   "dominio": "infomoney.com.br",
+   "grupo": "br",
+   "prioridade": 6,
+   "titulo": "Vale estima produzir 1 mi de t de cobre em 2040, cerca de 35% do Ebitda, diz CEO",
+   "url": "https://www.infomoney.com.br/mercados/vale-vale3-cobre-respondera-por-35-do-ebitda-em-2040-diz-ceo/",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-01",
+   "editoria": "EXTERIOR · COMMODITIES",
+   "trecho": "Em 2021, o Ebitda era composto 90% por minério de ferro, 5% por cobre e outros 5% por níquel"
+  },
+  {
+   "id": "m_41",
+   "canalId": "canal_infomoney",
+   "veiculo": "InfoMoney",
+   "dominio": "infomoney.com.br",
+   "grupo": "br",
+   "prioridade": 6,
+   "titulo": "De Itaú a WEG: as ações favoritas do Bradesco BBI para o primeiro semestre de 2027",
+   "url": "https://www.infomoney.com.br/mercados/de-itau-a-weg-as-acoes-favoritas-do-bradesco-bbi-para-o-primeiro-semestre-de-2027/",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-01",
+   "editoria": "BRASIL · BOLSA",
+   "trecho": "Banco possui exposição acima da média para ações do Brasil"
+  },
+  {
+   "id": "m_42",
+   "canalId": "canal_infomoney",
+   "veiculo": "InfoMoney",
+   "dominio": "infomoney.com.br",
+   "grupo": "br",
+   "prioridade": 6,
+   "titulo": "Nomeação de Trabuco para a Fazenda foi gesto de pragmatismo de Lula, diz Galípolo",
+   "url": "https://www.infomoney.com.br/economia/nomeacao-de-trabuco-para-a-fazenda-foi-gesto-de-pragmatismo-de-lula-diz-galipolo/",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-01",
+   "editoria": "BRASIL · POLÍTICA MONETÁRIA",
+   "trecho": "Gabriel Galípolo afirmou, ainda, que o papel do Banco Central é conter a inflação"
+  },
+  {
+   "id": "m_43",
+   "canalId": "canal_infomoney",
+   "veiculo": "InfoMoney",
+   "dominio": "infomoney.com.br",
+   "grupo": "br",
+   "prioridade": 6,
+   "titulo": "Trabuco diz que trabalho na Fazenda não começa do zero e se compromete à meta fiscal",
+   "url": "https://www.infomoney.com.br/politica/trabuco-diz-que-trabalho-na-fazenda-nao-comeca-do-zero-e-se-compromete-a-meta-fiscal/",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-01",
+   "editoria": "BRASIL · FISCAL",
+   "trecho": "Segundo o banqueiro, a trajetória consistente na melhoria do perfil da dívida pública, preservando as políticas sociais, levará a equipe a um ambiente de maior confiança"
+  },
+  {
+   "id": "m_44",
+   "canalId": "canal_infomoney",
+   "veiculo": "InfoMoney",
+   "dominio": "infomoney.com.br",
+   "grupo": "br",
+   "prioridade": 6,
+   "titulo": "Presidente do Senado marca para quinta-feira promulgação da PEC da Segurança Pública",
+   "url": "https://www.infomoney.com.br/politica/presidente-do-senado-marca-para-quinta-feira-promulgacao-da-pec-da-seguranca-publica/",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-01",
+   "editoria": "BRASIL · POLÍTICA",
+   "trecho": "Proposta endurece regras para integrantes de facções criminosas e amplia atribuições da PF; Lula já anunciou Alckmin para comandar novo ministério"
+  },
+  {
+   "id": "m_45",
+   "canalId": "canal_infomoney",
+   "veiculo": "InfoMoney",
+   "dominio": "infomoney.com.br",
+   "grupo": "br",
+   "prioridade": 6,
+   "titulo": "Wall Street inicia dezembro com tom positivo em meio a recuperação das ações de IA",
+   "url": "https://www.infomoney.com.br/mercados/wall-street-inicia-dezembro-com-tom-positivo-em-meio-a-recuperacao-das-acoes-de-ia/",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-01",
+   "editoria": "EXTERIOR · BOLSAS",
+   "trecho": "Todos os três principais índices caíram acentuadamente em novembro uma vez que a mudança no sentimento em torno do setor de IA alimentou a volatilidade"
+  },
+  {
+   "id": "m_46",
+   "canalId": "canal_infomoney",
+   "veiculo": "InfoMoney",
+   "dominio": "infomoney.com.br",
+   "grupo": "br",
+   "prioridade": 6,
+   "titulo": "Taxas sobem em correção após \"efeito Trabuco\", puxadas por Treasuries e petróleo",
+   "url": "https://www.infomoney.com.br/mercados/taxas-sobem-em-correcao-apos-efeito-trabuco-puxadas-por-treasuries-e-petroleo/",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-01",
+   "editoria": "EXTERIOR · POLÍTICA MONETÁRIA",
+   "trecho": "Os dados de atividade e emprego nos EUA vieram acima das expectativas, mostrando uma economia ainda resiliente e reforçando as apostas de novos aumentos de juros pelo Fed, apontou analista"
+  },
+  {
+   "id": "m_48",
+   "canalId": "canal_infomoney",
+   "veiculo": "InfoMoney",
+   "dominio": "infomoney.com.br",
+   "grupo": "br",
+   "prioridade": 6,
+   "titulo": "Petrobras considera queda de ações como temporária e espera retorno dos investidores",
+   "url": "https://www.infomoney.com.br/mercados/petrobras-considera-queda-de-acoes-como-temporaria-e-espera-retorno-dos-investidores/",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-02",
+   "editoria": "BRASIL · BOLSA",
+   "trecho": "Em declarações à imprensa após tocar o sino de abertura na Bolsa de Valores de Nova York nesta quarta-feira, a presidente da petroleira, Magda Chambriard, afirmou que a empresa não ficaria “sentada em cima de uma pilha de dinheiro”"
+  },
+  {
+   "id": "m_51",
+   "canalId": "canal_infomoney",
+   "veiculo": "InfoMoney",
+   "dominio": "infomoney.com.br",
+   "grupo": "br",
+   "prioridade": 6,
+   "titulo": "Alcolumbre diz que não há tempo para indicação ao STF neste ano",
+   "url": "https://www.infomoney.com.br/politica/alcolumbre-diz-que-nao-ha-tempo-para-indicacao-ao-stf-neste-ano/",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-02",
+   "editoria": "BRASIL · POLÍTICA",
+   "trecho": "O presidente do Senado também disse que Lula \"entendeu\" a situação e concordou em adiar indicação para 2027"
+  },
+  {
+   "id": "m_52",
+   "canalId": "canal_infomoney",
+   "veiculo": "InfoMoney",
+   "dominio": "infomoney.com.br",
+   "grupo": "br",
+   "prioridade": 6,
+   "titulo": "Wall Street encerra o dia sem direção única; Nvidia pesa sobre Nasdaq",
+   "url": "https://www.infomoney.com.br/mercados/wall-street-encerra-o-dia-sem-direcao-unica-nvidia-pesa-sobre-nasdaq/",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-02",
+   "editoria": "EXTERIOR · BOLSAS",
+   "trecho": "O Índice Dow Jones Industrial Average subiu, enquanto o S&P 500 teve leve oscilação negativa e o Nasdaq caiu"
+  },
+  {
+   "id": "m_53",
+   "canalId": "canal_infomoney",
+   "veiculo": "InfoMoney",
+   "dominio": "infomoney.com.br",
+   "grupo": "br",
+   "prioridade": 6,
+   "titulo": "B3: pregão será suspenso nas vésperas e datas dos feriados de Natal e ano-novo",
+   "url": "https://www.infomoney.com.br/mercados/b3-pregao-sera-suspenso-nas-vesperas-e-datas-dos-feriados-de-natal-e-ano-novo/",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-02",
+   "editoria": "BRASIL · BOLSA",
+   "trecho": "As atividades regulares da bolsa serão mantidas entre 28 e 30 de dezembro e serão retomadas depois do ano-novo na segunda-feira, 4 de janeiro de 2027"
+  },
+  {
+   "id": "m_54",
+   "canalId": "canal_infomoney",
+   "veiculo": "InfoMoney",
+   "dominio": "infomoney.com.br",
+   "grupo": "br",
+   "prioridade": 6,
+   "titulo": "Os motivos que levaram Lula a adiar indicação ao STF para 2027",
+   "url": "https://www.infomoney.com.br/politica/os-motivos-que-levaram-lula-a-adiar-indicacao-ao-stf-para-2027/",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-02",
+   "editoria": "BRASIL · POLÍTICA",
+   "trecho": "Presidente recua de decisão após não conseguir costurar um entendimento"
+  },
+  {
+   "id": "m_55",
+   "canalId": "canal_infomoney",
+   "veiculo": "InfoMoney",
+   "dominio": "infomoney.com.br",
+   "grupo": "br",
+   "prioridade": 6,
+   "titulo": "TCU vê risco de PLOA 2027 deixar resultado primário R$ 13,1 bi abaixo do piso da meta",
+   "url": "https://www.infomoney.com.br/politica/tcu-ve-risco-de-ploa-2027-deixar-resultado-primario-r-131-bi-abaixo-do-piso-da-meta/",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-03",
+   "editoria": "BRASIL · FISCAL",
+   "trecho": "O principal risco está na previsão de R$ 42 bilhões com a arrecadação do Imposto Seletivo"
+  },
+  {
+   "id": "m_56",
+   "canalId": "canal_infomoney",
+   "veiculo": "InfoMoney",
+   "dominio": "infomoney.com.br",
+   "grupo": "br",
+   "prioridade": 6,
+   "titulo": "Ibovespa tem 81% das ações valendo menos do que antes do 1º turno das eleições",
+   "url": "https://www.infomoney.com.br/mercados/ibovespa-tem-81-das-acoes-valendo-menos-do-que-antes-do-1o-turno-das-eleicoes/",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-03",
+   "editoria": "BRASIL · POLÍTICA",
+   "trecho": "Análise dos 76 ativos do Ibovespa revela as maiores altas e quedas em dois meses e mostra quais ações não sustentaram a recuperação após o segundo turno"
+  },
+  {
+   "id": "m_58",
+   "canalId": "canal_infomoney",
+   "veiculo": "InfoMoney",
+   "dominio": "infomoney.com.br",
+   "grupo": "br",
+   "prioridade": 6,
+   "titulo": "Senado aprova Estatuto do Aprendiz e reduz multa a empresas que descumprirem cota",
+   "url": "https://www.infomoney.com.br/brasil/senado-aprova-estatuto-do-aprendiz-e-reduz-multa-a-empresas-que-descumprirem-cota/",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-03",
+   "editoria": "BRASIL · POLÍTICA",
+   "trecho": "Emenda de Tereza Cristina (PP-MS) reduz penalidade de R$ 3 mil para R$ 1.500 e flexibiliza regras de contratação. Texto retorna à Câmara dos Deputados"
+  },
+  {
+   "id": "m_59",
+   "canalId": "canal_infomoney",
+   "veiculo": "InfoMoney",
+   "dominio": "infomoney.com.br",
+   "grupo": "br",
+   "prioridade": 6,
+   "titulo": "Senado adia votação de PL que reduz quarentena para indicação em agência reguladora",
+   "url": "https://www.infomoney.com.br/politica/senado-adia-votacao-de-pl-que-reduz-quarentena-para-indicacao-em-agencia-reguladora/",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-03",
+   "editoria": "BRASIL · POLÍTICA",
+   "trecho": "Após promulgação da PEC da Segurança Pública, Alcolumbre cancelou sessão em que seria analisada a proposta"
+  },
+  {
+   "id": "m_60",
+   "canalId": "canal_infomoney",
+   "veiculo": "InfoMoney",
+   "dominio": "infomoney.com.br",
+   "grupo": "br",
+   "prioridade": 6,
+   "titulo": "Vaga de Barroso no STF completa 411 dias e já registra maior vacância da história",
+   "url": "https://www.infomoney.com.br/politica/vaga-de-barroso-no-stf-completa-411-dias-e-ja-registra-maior-vacancia-da-historia/",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-03",
+   "editoria": "BRASIL · POLÍTICA",
+   "trecho": "Pressionado por aliados e pelo Senado, presidente decide adiar escolha para o Supremo; vaga aberta com a saída de Barroso já é a mais longa da história da Corte"
+  },
+  {
+   "id": "m_62",
+   "canalId": "canal_infomoney",
+   "veiculo": "InfoMoney",
+   "dominio": "infomoney.com.br",
+   "grupo": "br",
+   "prioridade": 6,
+   "titulo": "Governo transfere PF para Ministério da Segurança Pública; Abin ficará na Justiça",
+   "url": "https://www.infomoney.com.br/politica/governo-transfere-pf-para-ministerio-da-seguranca-publica-abin-ficara-na-justica/",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-03",
+   "editoria": "BRASIL · POLÍTICA",
+   "trecho": "Presidente assinou medida provisória que cria ministério durante promulgação da PEC da Segurança em cerimônia no Congresso"
+  },
+  {
+   "id": "m_63",
+   "canalId": "canal_infomoney",
+   "veiculo": "InfoMoney",
+   "dominio": "infomoney.com.br",
+   "grupo": "br",
+   "prioridade": 6,
+   "titulo": "Governo apresenta ao STF proposta de sistema para rastrear emendas parlamentares",
+   "url": "https://www.infomoney.com.br/politica/governo-apresenta-ao-stf-proposta-de-sistema-para-rastrear-emendas-parlamentares/",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-04",
+   "editoria": "BRASIL · POLÍTICA",
+   "trecho": "Novo sistema atende a pedido do ministro Flávio Dino, que solicitou uma solução conjunta entre governo e congresso para melhorar a fiscalização de emendas"
+  },
+  {
+   "id": "m_64",
+   "canalId": "canal_infomoney",
+   "veiculo": "InfoMoney",
+   "dominio": "infomoney.com.br",
+   "grupo": "br",
+   "prioridade": 6,
+   "titulo": "Exterior pode \"ajudar\" o Ibovespa em meio à volatilidade do mercado com fiscal?",
+   "url": "https://www.infomoney.com.br/mercados/exterior-pode-ajudar-o-ibovespa-em-meio-a-volatilidade-do-mercado-com-fiscal/",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-04",
+   "editoria": "BRASIL · BOLSA",
+   "trecho": "Menor exposição a techs em meio à turbulência pode ser um fator positivo para as ações da região, incluindo as do Brasil"
+  },
+  {
+   "id": "m_65",
+   "canalId": "canal_infomoney",
+   "veiculo": "InfoMoney",
+   "dominio": "infomoney.com.br",
+   "grupo": "br",
+   "prioridade": 6,
+   "titulo": "Payroll dos EUA expõe estagnação do emprego, mas inflação justifica alta de juros",
+   "url": "https://www.infomoney.com.br/mercados/payroll-dos-eua-estagnacao-juros-fed/",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-04",
+   "editoria": "BRASIL · INFLAÇÃO",
+   "trecho": "Corte de 78 mil vagas nos dados de setembro e outubro e a desaceleração salarial enfraquecem apostas de aperto monetário em 2027, mas pressão dos preços sustenta alta de 0,25 p.p. na próxima semana"
+  },
+  {
+   "id": "m_66",
+   "canalId": "canal_infomoney",
+   "veiculo": "InfoMoney",
+   "dominio": "infomoney.com.br",
+   "grupo": "br",
+   "prioridade": 6,
+   "titulo": "Lula diz que apoiadores de ministra negra para o STF ‘não podem ter pressa'",
+   "url": "https://www.infomoney.com.br/politica/lula-diz-que-apoiadores-de-ministra-negra-para-o-stf-nao-podem-ter-pressa/",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-04",
+   "editoria": "BRASIL · POLÍTICA",
+   "trecho": "Presidente adiou indicação de nome para o ano que vem após conversa com o presidente do Senado, Davi Alcolumbre"
+  },
+  {
+   "id": "m_67",
+   "canalId": "canal_infomoney",
+   "veiculo": "InfoMoney",
+   "dominio": "infomoney.com.br",
+   "grupo": "br",
+   "prioridade": 6,
+   "titulo": "Ajuste fiscal crível no Brasil pode fazer dólar cair a R$ 5,45, aponta Goldman Sachs",
+   "url": "https://www.infomoney.com.br/mercados/dolar-ajuste-fiscal-crivel-no-brasil-pode-fazer-moeda-cair-a-r-545-aponta-goldman-sachs/",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-04",
+   "editoria": "BRASIL · CÂMBIO",
+   "trecho": "Por outro lado, um ajuste considerado insuficiente poderá fazer a moeda brasileira voltar a incorporar um prêmio de risco mais elevado"
+  },
+  {
+   "id": "m_70",
+   "canalId": "canal_infomoney",
+   "veiculo": "InfoMoney",
+   "dominio": "infomoney.com.br",
+   "grupo": "br",
+   "prioridade": 6,
+   "titulo": "Bolsas de NY fecham em queda com techs diante de noticiário da OpenAI e Nvidia",
+   "url": "https://www.infomoney.com.br/mercados/nasdaq-e-sp-500-caem-com-nvidia-apos-noticia-de-atraso-de-relatorio-trimestral/",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-04",
+   "editoria": "EXTERIOR · BOLSAS",
+   "trecho": "A OpenAI não teria atingido as metas internas de receita para o quarto trimestre do ano antes de uma possível abertura de capital, segundo o Wall Street Journal"
+  },
+  {
+   "id": "m_72",
+   "canalId": "canal_advisorperspectives",
+   "veiculo": "Advisor Perspectives",
+   "dominio": "advisorperspectives.com",
+   "grupo": "intl",
+   "prioridade": 7,
+   "titulo": "Dallas Fed Manufacturing: Improved Business Conditions in November",
+   "url": "https://www.advisorperspectives.com/dshort/updates/2026/11/30/dallas-fed-manufacturing-business-conditions-november-2026?utm_source=dshort_feed&utm_medium=rss&utm_campaign=item_link",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-11-30",
+   "editoria": "EXTERIOR · POLÍTICA MONETÁRIA",
+   "trecho": "The Dallas Fed released its Texas Manufacturing Outlook Survey (TMOS) for November. The general business activity index fell 6.6 points to 6.8, indicating improved business conditions perceptions albeit to a lesser extent."
+  },
+  {
+   "id": "m_73",
+   "canalId": "canal_advisorperspectives",
+   "veiculo": "Advisor Perspectives",
+   "dominio": "advisorperspectives.com",
+   "grupo": "intl",
+   "prioridade": 7,
+   "titulo": "Moving Averages of the Ivy Portfolio and S&P 500: November 2026",
+   "url": "https://www.advisorperspectives.com/dshort/updates/2026/11/30/moving-averages-of-the-ivy-portfolio-and-s-p-500-november-2026?utm_source=dshort_feed&utm_medium=rss&utm_campaign=item_link",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-11-30",
+   "editoria": "EXTERIOR · BOLSAS",
+   "trecho": "Valid until the market close on December 31, 2026 This article provides an update on the monthly moving averages we track for the S&P 500 and the Ivy Portfolio after the close of the last business day of the month."
+  },
+  {
+   "id": "m_76",
+   "canalId": "canal_advisorperspectives",
+   "veiculo": "Advisor Perspectives",
+   "dominio": "advisorperspectives.com",
+   "grupo": "intl",
+   "prioridade": 7,
+   "titulo": "Initial Jobless Claims Down 10K, Lower Than Expected",
+   "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/03/initial-jobless-claims-down-10k-lower-than-expected?utm_source=dshort_feed&utm_medium=rss&utm_campaign=item_link",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-03",
+   "editoria": "EXTERIOR · ATIVIDADE",
+   "trecho": "In the week ending November 28th, initial jobless claims were at a seasonally adjusted level of 181,000, the lowest in 57 years. This represents a decrease of 10,000 from the previous week's figure and was lower than the forecast of 192,000."
+  },
+  {
+   "id": "m_79",
+   "canalId": "canal_advisorperspectives",
+   "veiculo": "Advisor Perspectives",
+   "dominio": "advisorperspectives.com",
+   "grupo": "intl",
+   "prioridade": 7,
+   "titulo": "The Big Four Recession Indicators: Employment",
+   "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/04/recession-indicators-employment-november-2026?utm_source=dshort_feed&utm_medium=rss&utm_campaign=item_link",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-04",
+   "editoria": "EXTERIOR · ATIVIDADE",
+   "trecho": "There is a general belief that there are four big indicators that the NBER Business Cycle Dating Committee weighs heavily in their cycle identification process. This commentary focuses on one of these indicators: nonfarm employment. In November, total nonfarm payrolls decreased by 6,000 while the…"
+  },
+  {
+   "id": "m_80",
+   "canalId": "canal_advisorperspectives",
+   "veiculo": "Advisor Perspectives",
+   "dominio": "advisorperspectives.com",
+   "grupo": "intl",
+   "prioridade": 7,
+   "titulo": "Treasury Yields Snapshot: December 4, 2026",
+   "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/04/treasury-yields-snapshot-december-4-2026?utm_source=dshort_feed&utm_medium=rss&utm_campaign=item_link",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-04",
+   "editoria": "EXTERIOR · POLÍTICA MONETÁRIA",
+   "trecho": "The yield on the 10-year note finished December 4, 2026 at 5.01% while the 2-year note ended at 4.79%."
+  },
+  {
+   "id": "m_81",
+   "canalId": "canal_advisorperspectives",
+   "veiculo": "Advisor Perspectives",
+   "dominio": "advisorperspectives.com",
+   "grupo": "intl",
+   "prioridade": 7,
+   "titulo": "S&P 500 Snapshot: Early Week Gains Erased",
+   "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/04/s-p-500-snapshot-early-week-gains-erased?utm_source=dshort_feed&utm_medium=rss&utm_campaign=item_link",
+   "linkConfirmado": true,
+   "publicadoEm": "2026-12-04",
+   "editoria": "EXTERIOR · BOLSAS",
+   "trecho": "The S&P 500 started the week off strong but a sharp sell off on Friday erased those early gains."
+  }
+ ]
+}

@@ -3,6 +3,16 @@
  "versao": 1,
  "pautas": [
   {
+   "arquivo": "2026-11-30.json",
+   "tipo": "semana",
+   "termo": null,
+   "inicio": "2026-11-30",
+   "fim": "2026-12-04",
+   "geradoEm": "2026-12-05T19:24:17.835Z",
+   "temas": 12,
+   "materias": 81
+  },
+  {
    "arquivo": "2026-11-23.json",
    "tipo": "semana",
    "termo": null,
@@ -21,27 +31,7 @@
    "geradoEm": "2026-11-21T18:03:34.324Z",
    "temas": 61,
    "materias": 354
-  },
-  {
-   "arquivo": "2026-11-02.json",
-   "tipo": "semana",
-   "termo": null,
-   "inicio": "2026-11-02",
-   "fim": "2026-11-06",
-   "geradoEm": "2026-11-07T16:47:58.976Z",
-   "temas": 40,
-   "materias": 279
-  },
-  {
-   "arquivo": "2026-10-26.json",
-   "tipo": "semana",
-   "termo": null,
-   "inicio": "2026-10-26",
-   "fim": "2026-11-01",
-   "geradoEm": "2026-11-01T14:09:32.876Z",
-   "temas": 51,
-   "materias": 344
   }
  ],
- "atualizadoEm": "2026-11-28T18:49:45.579Z"
+ "atualizadoEm": "2026-12-05T19:24:17.840Z"
 }
